@@ -1,0 +1,1614 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\TostadorPart2.elf C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  6 2026 17:23:55[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2bd88h (179592) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=0003bdb0 vaddr=3ffb0000 size=04268h ( 17000) load[0m
+[0;32mI (157) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=c389ch (800924) map[0m
+[0;32mI (442) esp_image: segment 3: paddr=001038c4 vaddr=3ffb4268 size=006a8h (  1704) load[0m
+[0;32mI (443) esp_image: segment 4: paddr=00103f74 vaddr=40080000 size=18934h (100660) load[0m
+[0;32mI (488) esp_image: segment 5: paddr=0011c8b0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[0;32mI (511) cpu_start: Multicore app[0m
+[0;32mI (519) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (519) cpu_start: Pro cpu start user code[0m
+[0;32mI (519) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (521) app_init: Application information:[0m
+[0;32mI (525) app_init: Project name:     TostadorPart2[0m
+[0;32mI (529) app_init: App version:      1[0m
+[0;32mI (533) app_init: Compile time:     Dec  6 2026 17:23:14[0m
+[0;32mI (538) app_init: ELF file SHA256:  3cf3caee0...[0m
+[0;32mI (542) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (546) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (550) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (554) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (558) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (564) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (569) heap_init: At 3FFBF680 len 00020980 (130 KiB): DRAM[0m
+[0;32mI (574) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (580) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (585) heap_init: At 40098934 len 000076CC (29 KiB): IRAM[0m
+[0;32mI (592) spi_flash: detected chip: generic[0m
+[0;32mI (594) spi_flash: flash io: dio[0m
+[0;33mW (597) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (611) main_task: Started on CPU0[0m
+[0;32mI (611) main_task: Calling app_main()[0m
+[0;33mW (641) DS3231: RTC sin hora valida (OSF/rango): se carga la hora de compilacion; SNTP la corregira[0m
+[0;32mI (641) DS3231: RTC listo (OSF=1, hora NO confiable aun)[0m
+[0;32mI (651) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (691) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;32mI (731) SD: Archivo activo /sdcard/L0000001.TXT, ultimo seq en SD = 0[0m
+[0;32mI (731) MAIN: Cursor: archivo=1 off=0 ultimo seq confirmado=0[0m
+[0;33mW (731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;32mI (751) wifi:wifi driver task: 3ffd086c, prio:23, stack:6656, core=0[0m
+[0;32mI (761) wifi:wifi firmware version: e12a754[0m
+[0;32mI (761) wifi:wifi certification version: v7.0[0m
+[0;32mI (761) wifi:config NVS flash: enabled[0m
+[0;32mI (761) wifi:config nano formatting: disabled[0m
+[0;32mI (771) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (771) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (771) wifi:Init management short buffer num: 32[0m
+[0;32mI (781) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (781) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (791) wifi:Init static rx buffer num: 10[0m
+[0;32mI (791) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (801) wifi_init: rx ba win: 6[0m
+[0;32mI (801) wifi_init: accept mbox: 6[0m
+[0;32mI (801) wifi_init: tcpip mbox: 32[0m
+[0;32mI (801) wifi_init: udp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp tx win: 5760[0m
+[0;32mI (811) wifi_init: tcp rx win: 5760[0m
+[0;32mI (821) wifi_init: tcp mss: 1440[0m
+[0;32mI (821) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (821) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (831) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (911) wifi:mode : sta (e0:8c:fe:e6:3e:80)[0m
+[0;32mI (921) wifi:enable tsf[0m
+[0;32mI (921) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (921) WEB: Conectando a 'TP-LINK_DDAE'...[0m
+[1;31mE (931) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (941) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (941) mqtt_client: Error transport connect[0m
+[0;33mW (941) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (941) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (951) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (951) mqtt_client: Client force reconnect requested[0m
+[1;31mE (961) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (961) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (971) mqtt_client: Error transport connect[0m
+[0;33mW (971) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (981) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (981) main_task: Returned from app_main()[0m
+[0;33mW (1731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;32mI (2471) MAIN: Reintentando MQTT (espera actual 2000 ms)[0m
+[0;32mI (2471) mqtt_client: Client force reconnect requested[0m
+[1;31mE (2471) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (2471) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (2481) mqtt_client: Error transport connect[0m
+[0;33mW (2481) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (2481) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (2731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (2731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (2731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (2731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (3341) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (3731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (4731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;32mI (4971) MAIN: Reintentando MQTT (espera actual 4000 ms)[0m
+[0;32mI (4971) mqtt_client: Client force reconnect requested[0m
+[1;31mE (4971) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (4971) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (4981) mqtt_client: Error transport connect[0m
+[0;33mW (4981) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (4981) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (5731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;33mW (5731) ROAST: ALERTA CAFE: tipo=4 temp=0.0 (rango 180-197)[0m
+[0;33mW (5731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+5140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (5731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (5751) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (5751) DS3231: Bus I2C reiniciado[0m
+[0;33mW (5761) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (5771) OLED: Fallo al refrescar el OLED[0m
+[0;33mW (6731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (7731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (8181) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (8731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (8731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (8731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (8731) DS3231: Bus I2C reiniciado[0m
+[0;32mI (9471) MAIN: Reintentando MQTT (espera actual 8000 ms)[0m
+[0;32mI (9471) mqtt_client: Client force reconnect requested[0m
+[1;31mE (9471) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (9471) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (9481) mqtt_client: Error transport connect[0m
+[0;33mW (9481) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (9481) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (9731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (10601) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (10731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[1;31mE (10751) sdmmc_cmd: sdmmc_write_sectors_dma: sdmmc_send_cmd returned 0x107, status 0x0[0m
+[1;31mE (10751) diskio_sdmmc: sdmmc_write_blocks failed (0x107)[0m
+[1;31mE (10751) sdmmc_cmd: sdmmc_write_sectors_dma: sdmmc_send_cmd returned 0x108, status 0x0[0m
+[1;31mE (10761) diskio_sdmmc: sdmmc_write_blocks failed (0x108)[0m
+[1;31mE (10761) SD: Fallo de SD (extraida?): 1 muestras retenidas en RAM[0m
+[0;33mW (10771) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (10771) TERMOCUPLAS: periodo cafe = 5044 ms[0m
+[0;33mW (10771) gpio: conflict found for GPIO[5][0m
+10140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+[0;33mW (10781) gpio: conflict found for GPIO[5][0m
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (10831) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (10831) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (10831) gpio: conflict found for GPIO[5][0m
+[1;31mE (10831) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+10490,1970-01-01 00:00:00,TAMBOR,71.25,OK,CLARO,OK,0
+[0;33mW (11731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (11731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (11731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (11731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (12731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (13031) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (13731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (14731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (14731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (14731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (14731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (15451) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (15731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (15731) TERMOCUPLAS: periodo cafe = 4955 ms[0m
+[0;33mW (15731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+15140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (16731) gpio: conflict found for GPIO[5][0m
+[0;33mW (16731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[1;31mE (16771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (16771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (16771) gpio: conflict found for GPIO[5][0m
+[1;31mE (16771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (17731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (17731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (17731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (17731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (17871) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (17991) MAIN: Reintentando MQTT (espera actual 16000 ms)[0m
+[0;32mI (17991) mqtt_client: Client force reconnect requested[0m
+[1;31mE (17991) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (17991) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (18001) mqtt_client: Error transport connect[0m
+[0;33mW (18001) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (18001) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (18731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (19731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (20291) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (20731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (20731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (20731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (20731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (20741) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+20140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+[0;33mW (20741) DS3231: Bus I2C reiniciado[0m
+!!! ALERTA CAFE (0.0 C)
+20440,1970-01-01 00:00:00,TAMBOR,71.50,OK,CLARO,OK,0
+[0;33mW (21731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (22031) gpio: conflict found for GPIO[5][0m
+[1;31mE (22071) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (22071) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (22071) gpio: conflict found for GPIO[5][0m
+[1;31mE (22071) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (22711) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (22731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (23731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (23731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (23731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (23731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (24731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (25131) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (25731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (25731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (25731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+25140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (26731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (26731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (26731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (26731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (27551) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (27731) gpio: conflict found for GPIO[5][0m
+[0;33mW (27731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[1;31mE (27771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (27771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (27771) gpio: conflict found for GPIO[5][0m
+[1;31mE (27771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (28731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (29731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (29731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (29731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (29731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (29971) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (30731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (30731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (30731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+30140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+30440,1970-01-01 00:00:00,TAMBOR,71.25,OK,CLARO,OK,0
+[0;33mW (31731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (32391) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (32731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (32731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (32731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (32731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (33031) gpio: conflict found for GPIO[5][0m
+[1;31mE (33071) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (33071) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (33071) gpio: conflict found for GPIO[5][0m
+[1;31mE (33071) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (33731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;32mI (34491) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (34491) mqtt_client: Client force reconnect requested[0m
+[1;31mE (34491) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (34491) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (34501) mqtt_client: Error transport connect[0m
+[0;33mW (34501) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (34501) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (34731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (34811) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (35731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (35731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (35731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (35731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (35741) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+35140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (35741) DS3231: Bus I2C reiniciado[0m
+[0;33mW (36731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (37231) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (37731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (38731) gpio: conflict found for GPIO[5][0m
+[0;33mW (38731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (38731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (38731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (38741) DS3231: Bus I2C reiniciado[0m
+[0;33mW (38741) OLED: Fallo al refrescar el OLED[0m
+[1;31mE (38771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (38771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (38771) gpio: conflict found for GPIO[5][0m
+[1;31mE (38771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (39651) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (39731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (40731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (40731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (40731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+40140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+40440,1970-01-01 00:00:00,TAMBOR,71.50,OK,CLARO,OK,0
+[0;33mW (41731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (41731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (41731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (41731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (42071) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (42731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (43731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (44031) gpio: conflict found for GPIO[5][0m
+[1;31mE (44071) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (44071) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (44071) gpio: conflict found for GPIO[5][0m
+[1;31mE (44071) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (44491) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (44731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (44731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (44731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (44731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (45731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (45731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (45731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+45140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (46731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (46921) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (47731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (47731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (47731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (47731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (48731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (49341) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (49731) gpio: conflict found for GPIO[5][0m
+[0;33mW (49731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[1;31mE (49771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (49771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (49771) gpio: conflict found for GPIO[5][0m
+[1;31mE (49771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (50731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (50731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (50731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (50731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (50741) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+50140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (50741) DS3231: Bus I2C reiniciado[0m
+50440,1970-01-01 00:00:00,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (51731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (51761) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (52731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (53731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (53731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (53731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (53731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (54181) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (54731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (55031) gpio: conflict found for GPIO[5][0m
+[1;31mE (55071) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (55071) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (55071) gpio: conflict found for GPIO[5][0m
+[1;31mE (55071) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (55731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (55731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (55731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+55140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (56601) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (56731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (56731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (56731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (56731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (57731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (58731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (59021) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (59731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (59731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (59731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (59731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (60731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (60731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (60731) gpio: conflict found for GPIO[5][0m
+[0;33mW (60731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+60140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (60771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (60771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (60771) gpio: conflict found for GPIO[5][0m
+[1;31mE (60771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+60440,1970-01-01 00:00:00,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (61441) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (61731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (62731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (62731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (62731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (62731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (63731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (63861) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (64731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;32mI (64991) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (64991) mqtt_client: Client force reconnect requested[0m
+[1;31mE (64991) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (64991) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (65001) mqtt_client: Error transport connect[0m
+[0;33mW (65001) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (65001) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (65731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (65731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (65731) gpio: conflict found for GPIO[5][0m
+[0;33mW (65731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+65140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (65731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (65751) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (65751) DS3231: Bus I2C reiniciado[0m
+[0;33mW (65761) OLED: Fallo al refrescar el OLED[0m
+[1;31mE (65771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (65771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (65771) gpio: conflict found for GPIO[5][0m
+[1;31mE (65781) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (66281) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (66731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (67731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (68701) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (68731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (68731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (68731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (68731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (69731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (70731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (70731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (70731) gpio: conflict found for GPIO[5][0m
+[0;33mW (70731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+70140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (70771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (70771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (70771) gpio: conflict found for GPIO[5][0m
+[1;31mE (70771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+70440,1970-01-01 00:00:00,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (71121) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (71731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (71731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (71731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (71731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (72731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (73541) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (73731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (74731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (74731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (74731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (74731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (75731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (75731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (75731) gpio: conflict found for GPIO[5][0m
+[0;33mW (75731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+75140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (75771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (75771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (75771) gpio: conflict found for GPIO[5][0m
+[1;31mE (75771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (75961) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (76731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (77731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (77731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (77731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (77731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (78381) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (78731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (79731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (80731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (80731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (80731) gpio: conflict found for GPIO[5][0m
+[0;33mW (80731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+80140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (80731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (80751) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (80751) DS3231: Bus I2C reiniciado[0m
+[0;33mW (80761) OLED: Fallo al refrescar el OLED[0m
+[1;31mE (80771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (80771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (80771) gpio: conflict found for GPIO[5][0m
+[1;31mE (80781) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (80801) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+80440,1970-01-01 00:00:00,TAMBOR,71.50,OK,CLARO,OK,0
+[0;33mW (81731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (82731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (83221) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (83731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (83731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (83731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (83731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (84731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (85641) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (85731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (85731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (85731) gpio: conflict found for GPIO[5][0m
+[0;33mW (85731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+85140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (85771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (85771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (85771) gpio: conflict found for GPIO[5][0m
+[1;31mE (85771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (86731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (86731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (86731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (86731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (87731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (88061) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (88731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (89731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (89731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (89731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (89731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (90481) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (90731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;33mW (90731) gpio: conflict found for GPIO[5][0m
+[0;32mI (90731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (90731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+90140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (90771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (90771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (90771) gpio: conflict found for GPIO[5][0m
+[1;31mE (90771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+90440,1970-01-01 00:00:00,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (91731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (92731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (92731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (92731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (92731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (92911) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (93731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (94731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (95331) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (95501) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (95501) mqtt_client: Client force reconnect requested[0m
+[1;31mE (95501) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (95501) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (95511) mqtt_client: Error transport connect[0m
+[0;33mW (95511) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (95511) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (95731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (95731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (95731) gpio: conflict found for GPIO[5][0m
+[0;33mW (95731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+95140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (95731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (95751) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (95761) DS3231: Bus I2C reiniciado[0m
+[0;33mW (95761) OLED: Fallo al refrescar el OLED[0m
+[1;31mE (95771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (95771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (95771) gpio: conflict found for GPIO[5][0m
+[1;31mE (95781) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (96731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (97731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (97751) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (98731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (98731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (98731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (98731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (99731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (100171) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (100731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (100731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (100731) gpio: conflict found for GPIO[5][0m
+[0;33mW (100731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+100140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (100771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (100771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (100771) gpio: conflict found for GPIO[5][0m
+[1;31mE (100771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+100440,1970-01-01 00:00:00,TAMBOR,72.00,OK,CLARO,OK,0
+[0;33mW (101731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (101731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (101731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (101731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (102591) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (102731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (103731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (104731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (104731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (104731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (104731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (105011) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (105731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (105731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (105731) gpio: conflict found for GPIO[5][0m
+[0;33mW (105731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+105140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (105771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (105771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (105771) gpio: conflict found for GPIO[5][0m
+[1;31mE (105771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (106731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (107431) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (107731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (107731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (107731) DS3231: Bus I2C reiniciado[0m
+[0;33mW (108731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (109731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (109851) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (110731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (110731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (110731) gpio: conflict found for GPIO[5][0m
+[0;33mW (110731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+110140,1970-01-01 00:00:00,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (110731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (110751) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (110761) DS3231: Bus I2C reiniciado[0m
+[0;33mW (110761) OLED: Fallo al refrescar el OLED[0m
+[1;31mE (110771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (110771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (110771) gpio: conflict found for GPIO[5][0m
+[1;31mE (110781) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+110440,1970-01-01 00:00:00,TAMBOR,71.25,OK,CLARO,OK,0
+[0;33mW (111731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (112271) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (112731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (113731) DS3231: Fallo lectura DS3231 (ESP_ERR_INVALID_RESPONSE)[0m
+[0;33mW (113731) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (113731) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (113731) DS3231: Bus I2C reiniciado[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  6 2026 17:23:55[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2bd88h (179592) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=0003bdb0 vaddr=3ffb0000 size=04268h ( 17000) load[0m
+[0;32mI (157) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=c389ch (800924) map[0m
+[0;32mI (442) esp_image: segment 3: paddr=001038c4 vaddr=3ffb4268 size=006a8h (  1704) load[0m
+[0;32mI (443) esp_image: segment 4: paddr=00103f74 vaddr=40080000 size=18934h (100660) load[0m
+[0;32mI (488) esp_image: segment 5: paddr=0011c8b0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[0;32mI (511) cpu_start: Multicore app[0m
+[0;32mI (519) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (519) cpu_start: Pro cpu start user code[0m
+[0;32mI (519) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (521) app_init: Application information:[0m
+[0;32mI (525) app_init: Project name:     TostadorPart2[0m
+[0;32mI (529) app_init: App version:      1[0m
+[0;32mI (533) app_init: Compile time:     Dec  6 2026 17:23:14[0m
+[0;32mI (538) app_init: ELF file SHA256:  3cf3caee0...[0m
+[0;32mI (542) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (546) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (550) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (554) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (558) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (564) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (569) heap_init: At 3FFBF680 len 00020980 (130 KiB): DRAM[0m
+[0;32mI (574) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (580) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (585) heap_init: At 40098934 len 000076CC (29 KiB): IRAM[0m
+[0;32mI (592) spi_flash: detected chip: generic[0m
+[0;32mI (594) spi_flash: flash io: dio[0m
+[0;33mW (597) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (611) main_task: Started on CPU0[0m
+[0;32mI (611) main_task: Calling app_main()[0m
+[0;32mI (641) DS3231: RTC listo (OSF=1, hora NO confiable aun)[0m
+[1;31mE (691) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (691) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (691) gpio: conflict found for GPIO[5][0m
+[1;31mE (691) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[1;31mE (701) SD: No se pudo montar la SD (ESP_ERR_INVALID_RESPONSE): se reintentara cada 5 s[0m
+[0;33mW (701) MAIN: Continuando sin SD: los datos solo saldrán por serial/OLED[0m
+[0;32mI (711) MAIN: Cursor: archivo=1 off=0 ultimo seq confirmado=0[0m
+[0;33mW (721) DS3231: OSF activo: hora no confiable hasta SNTP[0m
+[0;32mI (741) wifi:wifi driver task: 3ffd0460, prio:23, stack:6656, core=0[0m
+[0;32mI (751) wifi:wifi firmware version: e12a754[0m
+[0;32mI (751) wifi:wifi certification version: v7.0[0m
+[0;32mI (751) wifi:config NVS flash: enabled[0m
+[0;32mI (751) wifi:config nano formatting: disabled[0m
+[0;32mI (761) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (761) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (761) wifi:Init management short buffer num: 32[0m
+[0;32mI (771) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (771) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (781) wifi:Init static rx buffer num: 10[0m
+[0;32mI (781) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (791) wifi_init: rx ba win: 6[0m
+[0;32mI (791) wifi_init: accept mbox: 6[0m
+[0;32mI (791) wifi_init: tcpip mbox: 32[0m
+[0;32mI (791) wifi_init: udp mbox: 6[0m
+[0;32mI (801) wifi_init: tcp mbox: 6[0m
+[0;32mI (801) wifi_init: tcp tx win: 5760[0m
+[0;32mI (801) wifi_init: tcp rx win: 5760[0m
+[0;32mI (811) wifi_init: tcp mss: 1440[0m
+[0;32mI (811) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (811) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (821) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (901) wifi:mode : sta (e0:8c:fe:e6:3e:80)[0m
+[0;32mI (911) wifi:enable tsf[0m
+[0;32mI (911) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (911) WEB: Conectando a 'TP-LINK_DDAE'...[0m
+[1;31mE (921) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[0;32mI (931) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[1;31mE (931) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (931) mqtt_client: Error transport connect[0m
+[0;33mW (931) MAIN: MQTT_EVENT_ERROR[0m
+[0;32mI (941) mqtt_client: Client force reconnect requested[0m
+[0;33mW (941) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (941) main_task: Returned from app_main()[0m
+[1;31mE (951) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (961) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (961) mqtt_client: Error transport connect[0m
+[0;33mW (971) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (971) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (1951) MAIN: Reintentando MQTT (espera actual 2000 ms)[0m
+[0;32mI (1951) mqtt_client: Client force reconnect requested[0m
+[1;31mE (1951) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (1951) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (1961) mqtt_client: Error transport connect[0m
+[0;33mW (1961) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (1961) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (3331) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (4451) MAIN: Reintentando MQTT (espera actual 4000 ms)[0m
+[0;32mI (4451) mqtt_client: Client force reconnect requested[0m
+[1;31mE (4451) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (4451) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (4461) mqtt_client: Error transport connect[0m
+[0;33mW (4461) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (4461) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (5721) gpio: conflict found for GPIO[5][0m
+[0;33mW (5751) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[1;31mE (5761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (5761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (5761) gpio: conflict found for GPIO[5][0m
+[1;31mE (5761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+5131,2026-12-06 22:23:51,CAFE,72.25,OK,CLARO,OK,0
+[0;33mW (8171) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (8951) MAIN: Reintentando MQTT (espera actual 8000 ms)[0m
+[0;32mI (8951) mqtt_client: Client force reconnect requested[0m
+[1;31mE (8951) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (8951) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (8961) mqtt_client: Error transport connect[0m
+[0;33mW (8961) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (8961) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (10601) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (10721) TERMOCUPLAS: periodo cafe = 4947 ms[0m
+[0;33mW (10721) gpio: conflict found for GPIO[5][0m
+10131,2026-12-06 22:23:56,CAFE,72.75,OK,CLARO,OK,0
+[1;31mE (10761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (10761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (10761) gpio: conflict found for GPIO[5][0m
+[1;31mE (10761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+10430,2026-12-06 22:23:57,TAMBOR,71.25,OK,CLARO,OK,0
+[0;33mW (13021) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (15441) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (15721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (15721) gpio: conflict found for GPIO[5][0m
+15131,2026-12-06 22:24:01,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (15761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (15761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (15761) gpio: conflict found for GPIO[5][0m
+[1;31mE (15761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (17451) MAIN: Reintentando MQTT (espera actual 16000 ms)[0m
+[0;32mI (17451) mqtt_client: Client force reconnect requested[0m
+[1;31mE (17451) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (17451) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (17461) mqtt_client: Error transport connect[0m
+[0;33mW (17461) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (17461) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (17861) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (20281) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (20721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (20721) gpio: conflict found for GPIO[5][0m
+20131,2026-12-06 22:24:06,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (20761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (20761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (20761) gpio: conflict found for GPIO[5][0m
+[1;31mE (20761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+20430,2026-12-06 22:24:07,TAMBOR,71.25,OK,CLARO,OK,0
+[0;33mW (22701) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (25121) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (25721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (25721) gpio: conflict found for GPIO[5][0m
+25131,2026-12-06 22:24:11,CAFE,72.50,OK,CLARO,OK,0
+[1;31mE (25761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (25761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (25761) gpio: conflict found for GPIO[5][0m
+[1;31mE (25761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (27541) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (29961) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (30721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (30721) gpio: conflict found for GPIO[5][0m
+30131,2026-12-06 22:24:16,CAFE,72.75,OK,CLARO,OK,0
+[1;31mE (30761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (30761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (30761) gpio: conflict found for GPIO[5][0m
+[1;31mE (30761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+30430,2026-12-06 22:24:17,TAMBOR,71.25,OK,CLARO,OK,0
+[0;33mW (32381) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (33951) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (33951) mqtt_client: Client force reconnect requested[0m
+[1;31mE (33951) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (33951) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (33961) mqtt_client: Error transport connect[0m
+[0;33mW (33961) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (33961) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (34801) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (35721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (35721) gpio: conflict found for GPIO[5][0m
+35131,2026-12-06 22:24:21,CAFE,72.00,OK,CLARO,OK,0
+[1;31mE (35761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (35761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (35761) gpio: conflict found for GPIO[5][0m
+[1;31mE (35761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (37221) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (39651) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (40721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (40721) gpio: conflict found for GPIO[5][0m
+40131,2026-12-06 22:24:26,CAFE,72.75,OK,CLARO,OK,0
+[1;31mE (40761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (40761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (40761) gpio: conflict found for GPIO[5][0m
+[1;31mE (40761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+40430,2026-12-06 22:24:27,TAMBOR,71.25,OK,CLARO,OK,0
+[0;33mW (42071) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (44491) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (45721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (45721) gpio: conflict found for GPIO[5][0m
+45131,2026-12-06 22:24:31,CAFE,72.50,OK,CLARO,OK,0
+[1;31mE (45761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (45761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (45761) gpio: conflict found for GPIO[5][0m
+[1;31mE (45761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (46911) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (49331) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (50721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (50721) gpio: conflict found for GPIO[5][0m
+50131,2026-12-06 22:24:36,CAFE,72.50,OK,CLARO,OK,0
+[1;31mE (50751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (50751) gpio: conflict found for GPIO[5][0m
+[1;31mE (50751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+50430,2026-12-06 22:24:37,TAMBOR,71.50,OK,CLARO,OK,0
+[0;33mW (51751) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (54171) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (55721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (55721) gpio: conflict found for GPIO[5][0m
+55131,2026-12-06 22:24:41,CAFE,72.50,OK,CLARO,OK,0
+[1;31mE (55751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (55751) gpio: conflict found for GPIO[5][0m
+[1;31mE (55751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;33mW (56591) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (59011) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (60721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (60721) gpio: conflict found for GPIO[5][0m
+60131,2026-12-06 22:24:46,CAFE,72.75,OK,CLARO,OK,0
+[0;32mI (60761) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;33mW (61431) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (63021) TERMOCUPLAS: Timeout esperando bus SPI[0m
+[0;33mW (63021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+[0;33mW (63021) ROAST: ALERTA TAMBOR: tipo=4 temp=0.0 (rango 180-197)[0m
+60431,2026-12-06 22:24:47,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (63861) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (64451) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (64451) mqtt_client: Client force reconnect requested[0m
+[1;31mE (64451) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (64451) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (64461) mqtt_client: Error transport connect[0m
+[0;33mW (64461) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (64461) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (66281) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (67721) TERMOCUPLAS: Timeout esperando bus SPI[0m
+[0;33mW (67721) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;33mW (67721) ROAST: ALERTA CAFE: tipo=4 temp=0.0 (rango 180-197)[0m
+[0;32mI (67721) TERMOCUPLAS: periodo cafe = 7002 ms[0m
+65131,2026-12-06 22:24:51,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[1;31mE (68681) sdmmc_cmd: sdmmc_write_sectors_dma: sdmmc_send_cmd returned 0x107, status 0x0[0m
+[1;31mE (68681) diskio_sdmmc: sdmmc_write_blocks failed (0x107)[0m
+[0;33mW (68701) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[1;31mE (68861) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (68861) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (68861) task_wdt: Tasks currently running:[0m
+[1;31mE (68861) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (68861) task_wdt: CPU 1: sd_task[0m
+[1;31mE (68861) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40085A92:0x3FFB2950 0x40084E69:0x3FFB2970 0x40083631:0x3FFC80B0 0x4008365F:0x3FFC80D0 0x400E97ED:0x3FFC80F0 0x400E9AC5:0x3FFC8140 0x400E9F8A:0x3FFC81F0 0x400EA28F:0x3FFC8230 0x401849D5:0x3FFC8270 0x400EB71C:0x3FFC8290 0x400EB7DD:0x3FFC8300 0x400E7DCC:0x3FFC8350 0x400E4586:0x3FFC8370 0x400E4849:0x3FFC8390 0x400E4F4D:0x3FFC83B0 0x400E5062:0x3FFC83D0 0x400E69C5:0x3FFC83F0 0x400E8298:0x3FFC8420 0x400DCEB3:0x3FFC8440 0x400D7ACE:0x3FFC8460 0x40180BEE:0x3FFC8480 0x4018113D:0x3FFC84A0 0x400E0917:0x3FFC84C0 0x400E0AA0:0x3FFC84E0 0x400E0B8E:0x3FFC8550 0x400E0BF1:0x3FFC8610 0x400E0F7F:0x3FFC8630 0x4018F48E:0x3FFC86A0
+
+[1;31mE (69681) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, status 0x0[0m
+[1;31mE (69681) diskio_sdmmc: sdmmc_read_blocks failed (0x107)[0m
+[0;32mI (70431) ROAST: Inicio tueste CLARO (motor ON)[0m
+[0;32mI (70431) ROAST: Ventilador: CONTROL TERMICO[0m
+[1;31mE (70681) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, status 0x0[0m
+[1;31mE (70681) diskio_sdmmc: sdmmc_read_blocks failed (0x107)[0m
+[0;32mI (70691) SD: Archivo activo /sdcard/L0000001.TXT, ultimo seq en SD = 0[0m
+[0;32mI (70691) SD: SD (re)montada: se vacia el buffer en RAM[0m
+[0;33mW (71121) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[1;31mE (71701) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, status 0x0[0m
+[1;31mE (71701) diskio_sdmmc: sdmmc_read_blocks failed (0x107)[0m
+[1;31mE (72701) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, status 0x0[0m
+[1;31mE (72701) diskio_sdmmc: sdmmc_read_blocks failed (0x107)[0m
+[1;31mE (72701) SD: Fallo de SD (extraida?): 17 muestras retenidas en RAM[0m
+[0;32mI (72701) ROAST: Calefactor ENCENDIDO[0m
+[0;33mW (72711) gpio: conflict found for GPIO[5][0m
+[0;32mI (72711) TERMOCUPLAS: periodo cafe = 4994 ms[0m
+[0;33mW (72721) gpio: conflict found for GPIO[5][0m
+70131,2026-12-06 22:24:56,CAFE,62.25,OK,CLARO,CALENTANDO,2
+[0;32mI (72731) ROAST: Ventilador: APAGADO[0m
+[1;31mE (72771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (72771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (72771) gpio: conflict found for GPIO[5][0m
+[1;31mE (72771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+72430,2026-12-06 22:24:59,TAMBOR,71.50,OK,CLARO,CALENTANDO,2
+[0;33mW (73541) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (75721) TERMOCUPLAS: periodo cafe = 3003 ms[0m
+75131,2026-12-06 22:25:01,CAFE,73.00,OK,CLARO,CALENTANDO,5
+[0;33mW (75961) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (77721) gpio: conflict found for GPIO[5][0m
+[1;31mE (77761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (77761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (77761) gpio: conflict found for GPIO[5][0m
+[1;31mE (77761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (78381) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (78781) ROAST: Calefactor APAGADO[0m
+[0;32mI (78781) ROAST: Ventilador: ENFRIAMIENTO[0m
+[0;33mW (78781) ROAST: ENFRIAMIENTO: tueste terminado por el usuario[0m
+[0;32mI (80581) ROAST: Ventilador: APAGADO[0m
+[0;32mI (80581) ROAST: Fin del ciclo: cancelado por el usuario[0m
+[0;32mI (80721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+80131,2026-12-06 22:25:06,CAFE,72.50,OK,CLARO,OK,0
+[0;33mW (80801) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+80430,2026-12-06 22:25:07,TAMBOR,71.25,OK,CLARO,OK,0
+[0;33mW (83021) gpio: conflict found for GPIO[5][0m
+[1;31mE (83061) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (83061) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (83061) gpio: conflict found for GPIO[5][0m
+[1;31mE (83061) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (83221) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (85641) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (85721) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+85131,2026-12-06 22:25:11,CAFE,72.50,OK,CLARO,OK,0
+[0;33mW (88071) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (88721) gpio: conflict found for GPIO[5][0m
+[1;31mE (88761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (88761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (88761) gpio: conflict found for GPIO[5][0m
+[1;31mE (88761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (90491) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (90721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+90131,2026-12-06 22:25:16,CAFE,72.75,OK,CLARO,OK,0
+[0;33mW (91021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+[0;33mW (91021) ROAST: ALERTA TAMBOR: tipo=4 temp=0.0 (rango 180-197)[0m
+90430,2026-12-06 22:25:17,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (92911) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (94021) gpio: conflict found for GPIO[5][0m
+[1;31mE (94061) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (94061) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (94061) gpio: conflict found for GPIO[5][0m
+[1;31mE (94061) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (94971) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (94971) mqtt_client: Client force reconnect requested[0m
+[1;31mE (94971) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (94971) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (94981) mqtt_client: Error transport connect[0m
+[0;33mW (94981) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (94981) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (95331) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (95721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+95131,2026-12-06 22:25:21,CAFE,72.25,OK,CLARO,OK,0
+[0;33mW (97751) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (99721) gpio: conflict found for GPIO[5][0m
+[1;31mE (99761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (99761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (99761) gpio: conflict found for GPIO[5][0m
+[1;31mE (99761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (100171) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (100721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+100131,2026-12-06 22:25:26,CAFE,72.75,OK,CLARO,OK,0
+[0;33mW (101021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+100430,2026-12-06 22:25:27,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (102591) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (105011) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (105021) gpio: conflict found for GPIO[5][0m
+[1;31mE (105061) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (105061) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (105061) gpio: conflict found for GPIO[5][0m
+[1;31mE (105061) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (105721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+105131,2026-12-06 22:25:31,CAFE,72.00,OK,CLARO,OK,0
+[0;33mW (107431) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (109851) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (110721) gpio: conflict found for GPIO[5][0m
+[1;31mE (110761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (110761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (110761) gpio: conflict found for GPIO[5][0m
+[1;31mE (110761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (110771) TERMOCUPLAS: periodo cafe = 5050 ms[0m
+110131,2026-12-06 22:25:36,CAFE,72.25,OK,CLARO,OK,0
+[0;33mW (111071) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+110480,2026-12-06 22:25:37,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (112271) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (114691) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (115721) TERMOCUPLAS: periodo cafe = 4949 ms[0m
+[0;33mW (115721) gpio: conflict found for GPIO[5][0m
+115131,2026-12-06 22:25:41,CAFE,72.00,OK,CLARO,OK,0
+[1;31mE (115761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (115761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (115761) gpio: conflict found for GPIO[5][0m
+[1;31mE (115761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (117111) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (119531) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (120721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (120721) gpio: conflict found for GPIO[5][0m
+120131,2026-12-06 22:25:46,CAFE,72.50,OK,CLARO,OK,0
+[1;31mE (120761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (120761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (120761) gpio: conflict found for GPIO[5][0m
+[1;31mE (120761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (121021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+120430,2026-12-06 22:25:47,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (121961) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (124381) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (124981) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (124981) mqtt_client: Client force reconnect requested[0m
+[1;31mE (124981) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (124981) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (124991) mqtt_client: Error transport connect[0m
+[0;33mW (124991) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (124991) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (125721) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (125721) gpio: conflict found for GPIO[5][0m
+125131,2026-12-06 22:25:51,CAFE,72.50,OK,CLARO,OK,0
+[1;31mE (125761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (125761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (125761) gpio: conflict found for GPIO[5][0m
+[1;31mE (125761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (126801) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (129221) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (130721) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (130721) gpio: conflict found for GPIO[5][0m
+130131,2026-12-06 22:25:56,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (130761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (130761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (130761) gpio: conflict found for GPIO[5][0m
+[1;31mE (130761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (131021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+130430,2026-12-06 22:25:57,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (131641) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (134061) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (135721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (135721) gpio: conflict found for GPIO[5][0m
+135131,2026-12-06 22:26:01,CAFE,72.00,OK,CLARO,OK,0
+[1;31mE (135761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (135761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (135761) gpio: conflict found for GPIO[5][0m
+[1;31mE (135761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (136481) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (138901) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (140721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (140721) gpio: conflict found for GPIO[5][0m
+140131,2026-12-06 22:26:06,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (140761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (140761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (140761) gpio: conflict found for GPIO[5][0m
+[1;31mE (140761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (141021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+140430,2026-12-06 22:26:07,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (141321) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (143741) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (145721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (145721) gpio: conflict found for GPIO[5][0m
+145131,2026-12-06 22:26:11,CAFE,72.50,OK,CLARO,OK,0
+[1;31mE (145761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (145761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (145761) gpio: conflict found for GPIO[5][0m
+[1;31mE (145761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (146161) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (148581) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (150721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (150721) gpio: conflict found for GPIO[5][0m
+150131,2026-12-06 22:26:16,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (150761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (150761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (150761) gpio: conflict found for GPIO[5][0m
+[1;31mE (150761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (151001) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (151021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+150430,2026-12-06 22:26:17,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (153421) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (155481) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (155481) mqtt_client: Client force reconnect requested[0m
+[1;31mE (155481) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (155481) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (155491) mqtt_client: Error transport connect[0m
+[0;33mW (155491) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (155491) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (155721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (155721) gpio: conflict found for GPIO[5][0m
+155131,2026-12-06 22:26:21,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (155761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (155761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (155761) gpio: conflict found for GPIO[5][0m
+[1;31mE (155761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (155851) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (158271) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (160691) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (160721) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (160721) gpio: conflict found for GPIO[5][0m
+160131,2026-12-06 22:26:26,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (160761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (160761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (160761) gpio: conflict found for GPIO[5][0m
+[1;31mE (160761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (161021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+160430,2026-12-06 22:26:27,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (163111) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (165531) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (165721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (165721) gpio: conflict found for GPIO[5][0m
+165131,2026-12-06 22:26:31,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (165761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (165761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (165761) gpio: conflict found for GPIO[5][0m
+[1;31mE (165761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (167951) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (170371) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (170721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (170721) gpio: conflict found for GPIO[5][0m
+170131,2026-12-06 22:26:36,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (170761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (170761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (170761) gpio: conflict found for GPIO[5][0m
+[1;31mE (170761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (171021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+170430,2026-12-06 22:26:37,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (172791) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (175211) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (175721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (175721) gpio: conflict found for GPIO[5][0m
+175131,2026-12-06 22:26:41,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (175761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (175761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (175761) gpio: conflict found for GPIO[5][0m
+[1;31mE (175761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (177631) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (180051) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (180721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (180721) gpio: conflict found for GPIO[5][0m
+180131,2026-12-06 22:26:46,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (180761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (180761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (180761) gpio: conflict found for GPIO[5][0m
+[1;31mE (180761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (181021) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+180430,2026-12-06 22:26:47,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (182471) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (184891) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (185721) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (185721) gpio: conflict found for GPIO[5][0m
+185131,2026-12-06 22:26:51,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (185761) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (185761) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (185761) gpio: conflict found for GPIO[5][0m
+[1;31mE (185761) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (185981) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (185981) mqtt_client: Client force reconnect requested[0m
+[1;31mE (185981) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (185981) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (185991) mqtt_client: Error transport connect[0m
+[0;33mW (185991) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (185991) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+rted
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  6 2026 17:23:55[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2bd88h (179592) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=0003bdb0 vaddr=3ffb0000 size=04268h ( 17000) load[0m
+[0;32mI (157) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=c389ch (800924) map[0m
+[0;32mI (442) esp_image: segment 3: paddr=001038c4 vaddr=3ffb4268 size=006a8h (  1704) load[0m
+[0;32mI (443) esp_image: segment 4: paddr=00103f74 vaddr=40080000 size=18934h (100660) load[0m
+[0;32mI (488) esp_image: segment 5: paddr=0011c8b0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[0;32mI (511) cpu_start: Multicore app[0m
+[0;32mI (519) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (519) cpu_start: Pro cpu start user code[0m
+[0;32mI (519) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (521) app_init: Application information:[0m
+[0;32mI (525) app_init: Project name:     TostadorPart2[0m
+[0;32mI (529) app_init: App version:      1[0m
+[0;32mI (533) app_init: Compile time:     Dec  6 2026 17:23:14[0m
+[0;32mI (538) app_init: ELF file SHA256:  3cf3caee0...[0m
+[0;32mI (542) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (546) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (550) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (554) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (558) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (564) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (569) heap_init: At 3FFBF680 len 00020980 (130 KiB): DRAM[0m
+[0;32mI (574) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (580) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (585) heap_init: At 40098934 len 000076CC (29 KiB): IRAM[0m
+[0;32mI (592) spi_flash: detected chip: generic[0m
+[0;32mI (594) spi_flash: flash io: dio[0m
+[0;33mW (597) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (611) main_task: Started on CPU0[0m
+[0;32mI (611) main_task: Calling app_main()[0m
+[0;32mI (641) DS3231: RTC listo (OSF=1, hora NO confiable aun)[0m
+[0;32mI (651) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (691) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[1;31mE (5921) sdmmc_cmd: sdmmc_write_sectors_dma: sdmmc_send_cmd returned 0x107, status 0x0[0m
+[1;31mE (5921) diskio_sdmmc: sdmmc_write_blocks failed (0E (5931) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (5931) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (5931) task_wdt: Tasks currently running:[0m
+[1;31mE (5931) task_wdt: CPU 0: main[0m
+[1;31mE (5931) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (5931) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x400F3DC6:0x3FFB2320 0x400F41D0:0x3FFB2340 0x40084E69:0x3FFB2370 0x400D89CB:0x3FFC1410 0x400D8C90:0x3FFC1440 0x400D3479:0x3FFC1470 0x400DCE4D:0x3FFC1490 0x400D7AB6:0x3FFC14B0 0x40188D65:0x3FFC14D0 0x40180B2A:0x3FFC1500 0x4018184D:0x3FFC1520 0x40182D57:0x3FFC15A0 0x4008FF27:0x3FFC15D0 0x400E7D95:0x3FFC1630 0x400E45A6:0x3FFC1650 0x400E47F0:0x3FFC1670 0x400E4838:0x3FFC1690 0x400E4F4D:0x3FFC16B0 0x400E50A0:0x3FFC16D0 0x400E69C5:0x3FFC16F0 0x400E8298:0x3FFC1720 0x400DCEB3:0x3FFC1740 0x400D7ACE:0x3FFC1760 0x40180BEE:0x3FFC1780 0x4018113D:0x3FFC17A0 0x400E0917:0x3FFC17C0 0x400E0AA0:0x3FFC17E0 0x400E0B8E:0x3FFC1850 0x400E0E4F:0x3FFC1910 0x400DF0D0:0x3FFC1940 0x400D6F4F:0x3FFC1970 0x4018F48E:0x3FFC19A0
+
+x107)
+[1;31mE (6021) sdmmc_cmd: sdmmc_write_sectors_dma: sdmmc_send_cmd returned 0x108, status 0x0[0m
+[1;31mE (6021) diskio_sdmmc: sdmmc_write_blocks failed (0x108)[0m
+[0;32mI (6031) SD: Archivo activo /sdcard/L0000001.TXT, ultimo seq en SD = 0[0m
+[0;32mI (6041) MAIN: Cursor: archivo=1 off=0 ultimo seq confirmado=0[0m
+[0;33mW (6041) DS3231: OSF activo: hora no confiable hasta SNTP[0m
+[0;32mI (6061) wifi:wifi driver task: 3ffd086c, prio:23, stack:6656, core=0[0m
+[0;32mI (6071) wifi:wifi firmware version: e12a754[0m
+[0;32mI (6071) wifi:wifi certification version: v7.0[0m
+[0;32mI (6071) wifi:config NVS flash: enabled[0m
+[0;32mI (6071) wifi:config nano formatting: disabled[0m
+[0;32mI (6081) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (6081) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (6091) wifi:Init management short buffer num: 32[0m
+[0;32mI (6091) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (6091) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (6101) wifi:Init static rx buffer num: 10[0m
+[0;32mI (6101) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (6111) wifi_init: rx ba win: 6[0m
+[0;32mI (6111) wifi_init: accept mbox: 6[0m
+[0;32mI (6111) wifi_init: tcpip mbox: 32[0m
+[0;32mI (6121) wifi_init: udp mbox: 6[0m
+[0;32mI (6121) wifi_init: tcp mbox: 6[0m
+[0;32mI (6121) wifi_init: tcp tx win: 5760[0m
+I (6121) wifi_init: tcp rx win: 5760
+[0;32mI (6131) wifi_init: tcp mss: 1440[0m
+[0;32mI (6131) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (6131) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (6141) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (6221) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (6301) wifi:mode : sta (e0:8c:fe:e6:3e:80)[0m
+[0;32mI (6301) wifi:enable tsf[0m
+[0;32mI (6311) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (6311) WEB: Conectando a 'TP-LINK_DDAE'...[0m
+[1;31mE (6321) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (6321) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (6321) mqtt_client: Error transport connect[0m
+[0;33mW (6331) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (6331) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (6341) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (6341) mqtt_client: Client force reconnect requested[0m
+[1;31mE (6351) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (6351) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (6361) mqtt_client: Error transport connect[0m
+[0;33mW (6361) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (6361) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (6371) main_task: Returned from app_main()[0m
+[0;32mI (7861) MAIN: Reintentando MQTT (espera actual 2000 ms)[0m
+[0;32mI (7861) mqtt_client: Client force reconnect requested[0m
+[1;31mE (7861) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (7861) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (7871) mqtt_client: Error transport connect[0m
+[0;33mW (7871) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (7871) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (8731) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (10361) MAIN: Reintentando MQTT (espera actual 4000 ms)[0m
+[0;32mI (10361) mqtt_client: Client force reconnect requested[0m
+[1;31mE (10361) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (10361) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (10371) mqtt_client: Error transport connect[0m
+[0;33mW (10371) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (10371) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+10450,2026-12-06 22:42:31,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (11041) sdmmc_cmd: sdmmc_write_sectors_dma: sdmmc_send_cmd returned 0x108, status 0x0[0m
+[1;31mE (11041) diskio_sdmmc: sdmmc_write_blocks failed (0x108)[0m
+[1;31mE (11051) sdmmc_cmd: sdmmc_write_sectors_dma: sdmmc_send_cmd returned 0x108, status 0x0[0m
+[1;31mE (11051) diskio_sdmmc: sdmmc_write_blocks failed (0x108)[0m
+[1;31mE (11061) SD: Fallo de SD (extraida?): 1 muestras retenidas en RAM[0m
+[0;33mW (11151) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (12061) gpio: conflict found for GPIO[5][0m
+[0;33mW (12061) gpio: conflict found for GPIO[5][0m
+[1;31mE (12101) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (12101) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (12101) gpio: conflict found for GPIO[5][0m
+[1;31mE (12101) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (13571) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (14861) MAIN: Reintentando MQTT (espera actual 8000 ms)[0m
+[0;32mI (14861) mqtt_client: Client force reconnect requested[0m
+[1;31mE (14861) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (14861) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (14871) mqtt_client: Error transport connect[0m
+[0;33mW (14871) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (14871) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (15991) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (16041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+15450,2026-12-06 22:42:36,CAFE,71.25,OK,CLARO,OK,0
+[0;33mW (16341) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+[0;33mW (16341) ROAST: ALERTA TAMBOR: tipo=4 temp=0.0 (rango 180-197)[0m
+15750,2026-12-06 22:42:37,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (17341) gpio: conflict found for GPIO[5][0m
+[1;31mE (17381) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (17381) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (17381) gpio: conflict found for GPIO[5][0m
+[1;31mE (17381) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (18421) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (20831) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (21041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+20450,2026-12-06 22:42:41,CAFE,70.75,OK,CLARO,OK,0
+[0;33mW (23041) gpio: conflict found for GPIO[5][0m
+[1;31mE (23081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (23081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (23081) gpio: conflict found for GPIO[5][0m
+[1;31mE (23081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (23261) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (23361) MAIN: Reintentando MQTT (espera actual 16000 ms)[0m
+[0;32mI (23361) mqtt_client: Client force reconnect requested[0m
+[1;31mE (23361) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (23361) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (23371) mqtt_client: Error transport connect[0m
+[0;33mW (23371) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (23371) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (25681) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (26041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+25450,2026-12-06 22:42:46,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (26341) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+25750,2026-12-06 22:42:47,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (28101) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (28341) gpio: conflict found for GPIO[5][0m
+[1;31mE (28381) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (28381) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (28381) gpio: conflict found for GPIO[5][0m
+[1;31mE (28381) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (30521) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (31041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+30450,2026-12-06 22:42:51,CAFE,71.25,OK,CLARO,OK,0
+[0;33mW (32941) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (34041) gpio: conflict found for GPIO[5][0m
+[1;31mE (34081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (34081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (34081) gpio: conflict found for GPIO[5][0m
+[1;31mE (34081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (35361) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (36041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+35450,2026-12-06 22:42:56,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (36341) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+35750,2026-12-06 22:42:57,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (37781) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (39341) gpio: conflict found for GPIO[5][0m
+[0;32mI (39361) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (39361) mqtt_client: Client force reconnect requested[0m
+[1;31mE (39361) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (39361) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (39371) mqtt_client: Error transport connect[0m
+[0;33mW (39371) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (39371) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[1;31mE (39381) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (39391) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (39391) gpio: conflict found for GPIO[5][0m
+[1;31mE (39401) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (40201) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (41041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+40450,2026-12-06 22:43:01,CAFE,71.25,OK,CLARO,OK,0
+[0;33mW (42621) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (45041) gpio: conflict found for GPIO[5][0m
+[0;33mW (45041) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[1;31mE (45081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (45081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (45081) gpio: conflict found for GPIO[5][0m
+[1;31mE (45081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (46041) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+45450,2026-12-06 22:43:06,CAFE,71.25,OK,CLARO,OK,0
+[0;33mW (46341) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+45750,2026-12-06 22:43:07,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (47471) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (49891) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (50341) gpio: conflict found for GPIO[5][0m
+[1;31mE (50381) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (50381) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (50381) gpio: conflict found for GPIO[5][0m
+[1;31mE (50381) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (51041) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+50450,2026-12-06 22:43:11,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (52311) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (54731) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (56041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (56041) gpio: conflict found for GPIO[5][0m
+55450,2026-12-06 22:43:16,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (56081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (56081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (56081) gpio: conflict found for GPIO[5][0m
+[1;31mE (56081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (56341) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+55750,2026-12-06 22:43:17,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (57151) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (59571) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (61041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (61041) gpio: conflict found for GPIO[5][0m
+60450,2026-12-06 22:43:21,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (61081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (61081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (61081) gpio: conflict found for GPIO[5][0m
+[1;31mE (61081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (61991) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (64411) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (66041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (66041) gpio: conflict found for GPIO[5][0m
+65450,2026-12-06 22:43:26,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (66081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (66081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (66081) gpio: conflict found for GPIO[5][0m
+[1;31mE (66081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (66341) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+65750,2026-12-06 22:43:27,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (66831) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (69251) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (69871) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (69871) mqtt_client: Client force reconnect requested[0m
+[1;31mE (69871) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (69871) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (69881) mqtt_client: Error transport connect[0m
+[0;33mW (69881) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (69881) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (71041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (71041) gpio: conflict found for GPIO[5][0m
+70450,2026-12-06 22:43:31,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (71081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (71081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (71081) gpio: conflict found for GPIO[5][0m
+[1;31mE (71081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (71671) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (74091) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (76041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (76041) gpio: conflict found for GPIO[5][0m
+75450,2026-12-06 22:43:36,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (76081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (76081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (76081) gpio: conflict found for GPIO[5][0m
+[1;31mE (76081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (76341) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+75750,2026-12-06 22:43:37,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (76521) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (78931) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (81041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (81041) gpio: conflict found for GPIO[5][0m
+80450,2026-12-06 22:43:41,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (81081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (81081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (81081) gpio: conflict found for GPIO[5][0m
+[1;31mE (81081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (81361) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (83781) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;32mI (86041) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (86041) gpio: conflict found for GPIO[5][0m
+85450,2026-12-06 22:43:46,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (86081) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (86081) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (86081) gpio: conflict found for GPIO[5][0m
+[1;31mE (86081) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (86201) WEB: Sin conexion con 'TP-LINK_DDAE', reintentando...[0m
+[0;33mW (86341) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+85750,2026-12-06 22:43:47,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)

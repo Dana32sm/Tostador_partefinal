@@ -1,0 +1,416 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\TostadorPart2.elf C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM3'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  6 2026 17:23:55[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2bd78h (179576) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=0003bda0 vaddr=3ffb0000 size=04278h ( 17016) load[0m
+[0;32mI (157) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=c38e8h (801000) map[0m
+[0;32mI (442) esp_image: segment 3: paddr=00103910 vaddr=3ffb4278 size=00698h (  1688) load[0m
+[0;32mI (443) esp_image: segment 4: paddr=00103fb0 vaddr=40080000 size=18934h (100660) load[0m
+[0;32mI (488) esp_image: segment 5: paddr=0011c8ec vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[0;32mI (511) cpu_start: Multicore app[0m
+[0;32mI (519) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (519) cpu_start: Pro cpu start user code[0m
+[0;32mI (519) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (521) app_init: Application information:[0m
+[0;32mI (525) app_init: Project name:     TostadorPart2[0m
+[0;32mI (529) app_init: App version:      1[0m
+[0;32mI (533) app_init: Compile time:     Dec  8 2026 15:28:14[0m
+[0;32mI (538) app_init: ELF file SHA256:  4cc493504...[0m
+[0;32mI (542) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (546) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (550) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (554) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (558) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (564) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (569) heap_init: At 3FFBF670 len 00020990 (130 KiB): DRAM[0m
+[0;32mI (574) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (580) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (585) heap_init: At 40098934 len 000076CC (29 KiB): IRAM[0m
+[0;32mI (592) spi_flash: detected chip: generic[0m
+[0;32mI (594) spi_flash: flash io: dio[0m
+[0;33mW (597) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (611) main_task: Started on CPU0[0m
+[0;32mI (611) main_task: Calling app_main()[0m
+[0;32mI (641) DS3231: RTC listo (OSF=0, hora confiable)[0m
+[0;32mI (651) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (691) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;32mI (731) SD: Archivo activo /sdcard/L0000001.TXT, ultimo seq en SD = 1730[0m
+[0;32mI (731) MAIN: Cursor: archivo=1 off=158985 ultimo seq confirmado=1730[0m
+[0;32mI (751) wifi:wifi driver task: 3ffd087c, prio:23, stack:6656, core=0[0m
+[0;32mI (761) wifi:wifi firmware version: e12a754[0m
+[0;32mI (761) wifi:wifi certification version: v7.0[0m
+[0;32mI (761) wifi:config NVS flash: enabled[0m
+[0;32mI (761) wifi:config nano formatting: disabled[0m
+[0;32mI (771) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (771) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (781) wifi:Init management short buffer num: 32[0m
+[0;32mI (781) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (781) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (791) wifi:Init static rx buffer num: 10[0m
+[0;32mI (791) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (801) wifi_init: rx ba win: 6[0m
+[0;32mI (801) wifi_init: accept mbox: 6[0m
+[0;32mI (801) wifi_init: tcpip mbox: 32[0m
+[0;32mI (801) wifi_init: udp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp tx win: 5760[0m
+[0;32mI (811) wifi_init: tcp rx win: 5760[0m
+[0;32mI (821) wifi_init: tcp mss: 1440[0m
+[0;32mI (821) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (821) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (831) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (921) wifi:mode : sta (e0:8c:fe:e6:3e:80)[0m
+[0;32mI (921) wifi:enable tsf[0m
+[0;32mI (921) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (921) WEB: Conectando a 'Redmi 15'...[0m
+[0;32mI (931) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (941) wifi:state: auth -> assoc (0x0)[0m
+[1;31mE (951) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (951) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (951) mqtt_client: Error transport connect[0m
+[0;33mW (951) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (961) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (961) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (971) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (971) mqtt_client: Client force reconnect requested[0m
+[1;31mE (991) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (991) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (991) mqtt_client: Error transport connect[0m
+[0;32mI (991) wifi:W (991) MAIN: MQTT_EVENT_ERROR[0m
+connected with Redmi 15, aid = 10, channel 1, BW20, bssid = 26:1a:10:97:59:73W (1001) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff
+
+[0;32mI (1011) wifi:security: WPA2-PSK, phy: bgn, rssi: -64, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (1021) wifi:pm start, type: 0[0m
+
+[0;32mI (1021) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1031) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (1041) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (991) main_task: Returned from app_main()[0m
+[0;32mI (2071) esp_netif_handlers: sta ip: 10.186.87.14, mask: 255.255.255.0, gw: 10.186.87.168[0m
+[0;32mI (2071) WEB: Conectado. Abre en el navegador: http://10.186.87.14[0m
+[0;32mI (2481) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (2481) mqtt_client: Client force reconnect requested[0m
+[0;32mI (2671) wifi:<ba-add>idx:0 (ifx:0, 26:1a:10:97:59:73), tid:0, ssn:3, winSize:64[0m
+[0;32mI (2701) MAIN: MQTT conectado[0m
+[0;32mI (5731) TERMOCUPLAS: raw=0x0901[0m
+5140,2026-12-08 22:56:37,CAFE,72.00,OK,CLARO,OK,0
+[0;32mI (10731) TERMOCUPLAS: raw=0x08F9[0m
+10140,2026-12-08 22:56:42,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (11431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (11731) TERMOCUPLAS: raw=0x08E1[0m
+11140,2026-12-08 22:56:43,TAMBOR,71.00,OK,CLARO,OK,0
+[0;32mI (15731) TERMOCUPLAS: raw=0x0909[0m
+15140,2026-12-08 22:56:47,CAFE,72.25,OK,CLARO,OK,0
+[0;32mI (20731) TERMOCUPLAS: raw=0x0901[0m
+20140,2026-12-08 22:56:52,CAFE,72.00,OK,CLARO,OK,0
+[0;32mI (21431) TERMOCUPLAS: raw=0x08F1[0m
+[0;32mI (21731) TERMOCUPLAS: raw=0x08E9[0m
+21140,2026-12-08 22:56:53,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (25731) TERMOCUPLAS: raw=0x08F9[0m
+25140,2026-12-08 22:56:57,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (30731) TERMOCUPLAS: raw=0x0909[0m
+30140,2026-12-08 22:57:02,CAFE,72.25,OK,CLARO,OK,0
+[0;32mI (31431) TERMOCUPLAS: raw=0x08F1[0m
+[0;32mI (31731) TERMOCUPLAS: raw=0x08F1[0m
+31140,2026-12-08 22:57:03,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (34951) WEB: SNTP sincronizado (epoch=1796770628): se ajustara el DS3231[0m
+[0;32mI (34961) wifi:<ba-add>idx:1 (ifx:0, 26:1a:10:97:59:73), tid:1, ssn:0, winSize:64[0m
+[0;32mI (35731) TERMOCUPLAS: raw=0x08F9[0m
+35140,2026-12-08 22:57:07,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (35731) DS3231: SNTP: RTC ajustado. antes=1796770628 ahora=1796770629 delta=+1 s[0m
+[0;32mI (40731) TERMOCUPLAS: raw=0x0909[0m
+40140,2026-12-08 22:57:12,CAFE,72.25,OK,CLARO,OK,0
+[0;32mI (41431) TERMOCUPLAS: raw=0x08D9[0m
+[0;32mI (41731) TERMOCUPLAS: raw=0x08F1[0m
+41140,2026-12-08 22:57:13,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (45731) TERMOCUPLAS: raw=0x08F1[0m
+45140,2026-12-08 22:57:17,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (50731) TERMOCUPLAS: raw=0x08E9[0m
+50140,2026-12-08 22:57:22,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (51431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (51731) TERMOCUPLAS: raw=0x08E9[0m
+51140,2026-12-08 22:57:23,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (55731) TERMOCUPLAS: raw=0x08F9[0m
+55140,2026-12-08 22:57:27,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (60731) TERMOCUPLAS: raw=0x08F9[0m
+60140,2026-12-08 22:57:32,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (61431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (61731) TERMOCUPLAS: raw=0x08E9[0m
+61140,2026-12-08 22:57:33,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (65731) TERMOCUPLAS: raw=0x08F9[0m
+65140,2026-12-08 22:57:37,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (70731) TERMOCUPLAS: raw=0x08F9[0m
+70140,2026-12-08 22:57:42,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (71431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (71731) TERMOCUPLAS: raw=0x08E9[0m
+71140,2026-12-08 22:57:43,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (75731) TERMOCUPLAS: raw=0x08F9[0m
+75140,2026-12-08 22:57:47,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (80731) TERMOCUPLAS: raw=0x08F9[0m
+80140,2026-12-08 22:57:52,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (81431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (81731) TERMOCUPLAS: raw=0x08E9[0m
+81140,2026-12-08 22:57:53,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (85731) TERMOCUPLAS: raw=0x08F9[0m
+85140,2026-12-08 22:57:57,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (90731) TERMOCUPLAS: raw=0x08F9[0m
+90140,2026-12-08 22:58:02,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (91431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (91731) TERMOCUPLAS: raw=0x08E9[0m
+91140,2026-12-08 22:58:03,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (95731) TERMOCUPLAS: raw=0x08E9[0m
+95140,2026-12-08 22:58:07,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (100731) TERMOCUPLAS: raw=0x08F9[0m
+100140,2026-12-08 22:58:12,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (101431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (101731) TERMOCUPLAS: raw=0x08D9[0m
+101140,2026-12-08 22:58:13,TAMBOR,70.75,OK,CLARO,OK,0
+[0;32mI (101741) SD: tiempo de escritura SD: prom=15140 us max=23235 us (n=30)[0m
+[0;32mI (105731) TERMOCUPLAS: raw=0x08F1[0m
+105140,2026-12-08 22:58:17,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (110731) TERMOCUPLAS: raw=0x08E9[0m
+110140,2026-12-08 22:58:22,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (111431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (111731) TERMOCUPLAS: raw=0x08F1[0m
+111140,2026-12-08 22:58:23,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (115731) TERMOCUPLAS: raw=0x08E9[0m
+115140,2026-12-08 22:58:27,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (120731) TERMOCUPLAS: raw=0x08E9[0m
+120140,2026-12-08 22:58:32,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (121431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (121731) TERMOCUPLAS: raw=0x08D1[0m
+121140,2026-12-08 22:58:33,TAMBOR,70.50,OK,CLARO,OK,0
+[0;32mI (125731) TERMOCUPLAS: raw=0x08E9[0m
+125140,2026-12-08 22:58:37,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (130731) TERMOCUPLAS: raw=0x08E9[0m
+130140,2026-12-08 22:58:42,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (131431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (131731) TERMOCUPLAS: raw=0x08E9[0m
+131140,2026-12-08 22:58:43,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (135731) TERMOCUPLAS: raw=0x08E9[0m
+135140,2026-12-08 22:58:47,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (140731) TERMOCUPLAS: raw=0x08E1[0m
+140140,2026-12-08 22:58:52,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (141431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (141731) TERMOCUPLAS: raw=0x08D1[0m
+141140,2026-12-08 22:58:53,TAMBOR,70.50,OK,CLARO,OK,0
+[0;32mI (145731) TERMOCUPLAS: raw=0x08E9[0m
+145140,2026-12-08 22:58:57,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (150731) TERMOCUPLAS: raw=0x08E1[0m
+150140,2026-12-08 22:59:02,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (151431) TERMOCUPLAS: raw=0x08D9[0m
+[0;32mI (151731) TERMOCUPLAS: raw=0x08E9[0m
+151140,2026-12-08 22:59:03,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (155731) TERMOCUPLAS: raw=0x08E9[0m
+155140,2026-12-08 22:59:07,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (160731) TERMOCUPLAS: raw=0x08F1[0m
+160140,2026-12-08 22:59:12,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (161431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (161731) TERMOCUPLAS: raw=0x08E9[0m
+161140,2026-12-08 22:59:13,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (165731) TERMOCUPLAS: raw=0x08E9[0m
+165140,2026-12-08 22:59:17,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (170731) TERMOCUPLAS: raw=0x08E1[0m
+170140,2026-12-08 22:59:22,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (171431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (171731) TERMOCUPLAS: raw=0x08E9[0m
+171140,2026-12-08 22:59:23,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (175731) TERMOCUPLAS: raw=0x08F1[0m
+175140,2026-12-08 22:59:27,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (180731) TERMOCUPLAS: raw=0x08E9[0m
+180141,2026-12-08 22:59:32,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (181431) TERMOCUPLAS: raw=0x08D9[0m
+[0;32mI (181731) TERMOCUPLAS: raw=0x08E9[0m
+181140,2026-12-08 22:59:33,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (185731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (185731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;33mW (185731) ROAST: ALERTA CAFE: tipo=4 temp=0.0 (rango 180-197)[0m
+185140,2026-12-08 22:59:37,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (190731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (190731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+190140,2026-12-08 22:59:42,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (191431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (191731) TERMOCUPLAS: raw=0x08F1[0m
+191140,2026-12-08 22:59:43,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (195731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (195731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+195140,2026-12-08 22:59:47,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (200731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (200731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+200140,2026-12-08 22:59:52,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (201431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (201731) TERMOCUPLAS: raw=0x08F1[0m
+201140,2026-12-08 22:59:53,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (201741) SD: tiempo de escritura SD: prom=14585 us max=17512 us (n=30)[0m
+[0;32mI (205731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (205731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+205140,2026-12-08 22:59:57,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (210731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (210731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+210140,2026-12-08 23:00:02,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (211431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (211731) TERMOCUPLAS: raw=0x08E9[0m
+211140,2026-12-08 23:00:03,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (215731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (215731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+215140,2026-12-08 23:00:07,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (220731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (220731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+220140,2026-12-08 23:00:12,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (221431) TERMOCUPLAS: raw=0x08D9[0m
+[0;32mI (221731) TERMOCUPLAS: raw=0x08E1[0m
+221140,2026-12-08 23:00:13,TAMBOR,71.00,OK,CLARO,OK,0
+[0;32mI (225731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (225731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+225140,2026-12-08 23:00:17,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (230731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (230731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+230140,2026-12-08 23:00:22,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (231431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (231731) TERMOCUPLAS: raw=0x08F1[0m
+231140,2026-12-08 23:00:23,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (235731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (235731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+235140,2026-12-08 23:00:27,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (240731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (240731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+240140,2026-12-08 23:00:32,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (241431) TERMOCUPLAS: raw=0x08E1[0m
+[0;32mI (241731) TERMOCUPLAS: raw=0x08F1[0m
+241140,2026-12-08 23:00:33,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (245731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (245731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+245140,2026-12-08 23:00:37,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (250731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (250731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+250140,2026-12-08 23:00:42,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;32mI (251431) TERMOCUPLAS: raw=0x08F9[0m
+[0;32mI (251731) TERMOCUPLAS: raw=0x08F9[0m
+251140,2026-12-08 23:00:43,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (255731) TERMOCUPLAS: raw=0x08D9[0m
+255140,2026-12-08 23:00:47,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (260731) TERMOCUPLAS: raw=0x08E1[0m
+260140,2026-12-08 23:00:52,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (261431) TERMOCUPLAS: raw=0x08E9[0m
+[0;32mI (261731) TERMOCUPLAS: raw=0x08E9[0m
+261140,2026-12-08 23:00:53,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (265731) TERMOCUPLAS: raw=0x08D9[0m
+265140,2026-12-08 23:00:57,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (270731) TERMOCUPLAS: raw=0x08D9[0m
+270140,2026-12-08 23:01:02,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (271431) TERMOCUPLAS: raw=0x08F1[0m
+[0;32mI (271731) TERMOCUPLAS: raw=0x0909[0m
+271140,2026-12-08 23:01:03,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (275731) TERMOCUPLAS: raw=0x08E9[0m
+275140,2026-12-08 23:01:07,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (280731) TERMOCUPLAS: raw=0x08F1[0m
+280140,2026-12-08 23:01:12,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (281431) TERMOCUPLAS: raw=0x0901[0m
+[0;32mI (281731) TERMOCUPLAS: raw=0x08F9[0m
+281140,2026-12-08 23:01:13,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (285731) TERMOCUPLAS: raw=0x08F9[0m
+285140,2026-12-08 23:01:17,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (290731) TERMOCUPLAS: raw=0x08F9[0m
+290140,2026-12-08 23:01:22,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (291431) TERMOCUPLAS: raw=0x7FFD[0m
+[0;32mI (291731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (291731) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+[0;33mW (291731) ROAST: ALERTA TAMBOR: tipo=4 temp=0.0 (rango 180-197)[0m
+291140,2026-12-08 23:01:23,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;32mI (295731) TERMOCUPLAS: raw=0x08F1[0m
+295140,2026-12-08 23:01:27,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (300731) TERMOCUPLAS: raw=0x08E9[0m
+300140,2026-12-08 23:01:32,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (301431) TERMOCUPLAS: raw=0x7FFD[0m
+[0;32mI (301731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (301731) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+301140,2026-12-08 23:01:33,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;32mI (301741) SD: tiempo de escritura SD: prom=14684 us max=18324 us (n=30)[0m
+[0;32mI (305731) TERMOCUPLAS: raw=0x08F9[0m
+305140,2026-12-08 23:01:37,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (310731) TERMOCUPLAS: raw=0x08F9[0m
+310140,2026-12-08 23:01:42,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (311431) TERMOCUPLAS: raw=0x7FFD[0m
+[0;32mI (311731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (311731) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+311140,2026-12-08 23:01:43,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;32mI (315731) TERMOCUPLAS: raw=0x08F9[0m
+315140,2026-12-08 23:01:47,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (320731) TERMOCUPLAS: raw=0x0901[0m
+320140,2026-12-08 23:01:52,CAFE,72.00,OK,CLARO,OK,0
+[0;32mI (321431) TERMOCUPLAS: raw=0x7FFD[0m
+[0;32mI (321731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (321731) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+321140,2026-12-08 23:01:53,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;32mI (325731) TERMOCUPLAS: raw=0x08E9[0m
+325141,2026-12-08 23:01:57,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (330731) TERMOCUPLAS: raw=0x08F9[0m
+330140,2026-12-08 23:02:02,CAFE,71.75,OK,CLARO,OK,0
+[0;32mI (331431) TERMOCUPLAS: raw=0x7FFD[0m
+[0;32mI (331731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (331731) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+331140,2026-12-08 23:02:03,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;32mI (335731) TERMOCUPLAS: raw=0x08E9[0m
+335140,2026-12-08 23:02:07,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (340731) TERMOCUPLAS: raw=0x08F1[0m
+340140,2026-12-08 23:02:12,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (341431) TERMOCUPLAS: raw=0x7FFD[0m
+[0;32mI (341731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (341731) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+341140,2026-12-08 23:02:13,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;32mI (345731) TERMOCUPLAS: raw=0x08F1[0m
+345140,2026-12-08 23:02:17,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (350731) TERMOCUPLAS: raw=0x08F1[0m
+350140,2026-12-08 23:02:22,CAFE,71.50,OK,CLARO,OK,0
+[0;32mI (351431) TERMOCUPLAS: raw=0x7FFD[0m
+[0;32mI (351731) TERMOCUPLAS: raw=0x7FFD[0m
+[0;33mW (351731) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+351140,2026-12-08 23:02:23,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;32mI (355731) TERMOCUPLAS: raw=0x0911[0m
+355140,2026-12-08 23:02:27,CAFE,72.50,OK,CLARO,OK,0

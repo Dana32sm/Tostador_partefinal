@@ -1,0 +1,729 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\TostadorPart2.elf C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  6 2026 17:23:55[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2bd88h (179592) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=0003bdb0 vaddr=3ffb0000 size=04268h ( 17000) load[0m
+[0;32mI (157) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=c389ch (800924) map[0m
+[0;32mI (442) esp_image: segment 3: paddr=001038c4 vaddr=3ffb4268 size=006a8h (  1704) load[0m
+[0;32mI (443) esp_image: segment 4: paddr=00103f74 vaddr=40080000 size=18934h (100660) load[0m
+[0;32mI (488) esp_image: segment 5: paddr=0011c8b0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[0;32mI (511) cpu_start: Multicore app[0m
+[0;32mI (519) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (519) cpu_start: Pro cpu start user code[0m
+[0;32mI (519) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (521) app_init: Application information:[0m
+[0;32mI (525) app_init: Project name:     TostadorPart2[0m
+[0;32mI (529) app_init: App version:      1[0m
+[0;32mI (533) app_init: Compile time:     Dec  6 2026 17:47:36[0m
+[0;32mI (538) app_init: ELF file SHA256:  1f65705ac...[0m
+[0;32mI (542) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (546) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (550) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (554) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (558) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (564) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (569) heap_init: At 3FFBF680 len 00020980 (130 KiB): DRAM[0m
+[0;32mI (574) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (580) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (585) heap_init: At 40098934 len 000076CC (29 KiB): IRAM[0m
+[0;32mI (592) spi_flash: detected chip: generic[0m
+[0;32mI (594) spi_flash: flash io: dio[0m
+[0;33mW (597) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (611) main_task: Started on CPU0[0m
+[0;32mI (611) main_task: Calling app_main()[0m
+[0;33mW (641) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (641) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;33mW (641) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (651) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (651) i2c.master: I2C hardware timeout detected[0m
+[0;33mW (661) DS3231: RTC sin hora valida (OSF/rango): se carga la hora de compilacion; SNTP la corregira[0m
+[0;33mW (661) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (671) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[0;32mI (681) DS3231: RTC listo (OSF=1, hora NO confiable aun)[0m
+[1;31mE (731) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (731) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (731) gpio: conflict found for GPIO[5][0m
+[1;31mE (731) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[1;31mE (741) SD: No se pudo montar la SD (ESP_ERR_INVALID_RESPONSE): se reintentara cada 5 s[0m
+[0;33mW (741) MAIN: Continuando sin SD: los datos solo saldrán por serial/OLED[0m
+[0;32mI (751) MAIN: Cursor: archivo=1 off=0 ultimo seq confirmado=0[0m
+[0;33mW (761) DS3231: OSF activo: hora no confiable hasta SNTP[0m
+[0;32mI (781) wifi:wifi driver task: 3ffd0460, prio:23, stack:6656, core=0[0m
+[0;32mI (791) wifi:wifi firmware version: e12a754[0m
+[0;32mI (791) wifi:wifi certification version: v7.0[0m
+[0;32mI (791) wifi:config NVS flash: enabled[0m
+[0;32mI (791) wifi:config nano formatting: disabled[0m
+[0;32mI (801) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (801) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (801) wifi:Init management short buffer num: 32[0m
+[0;32mI (811) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (811) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (821) wifi:Init static rx buffer num: 10[0m
+[0;32mI (821) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (831) wifi_init: rx ba win: 6[0m
+[0;32mI (831) wifi_init: accept mbox: 6[0m
+[0;32mI (831) wifi_init: tcpip mbox: 32[0m
+[0;32mI (831) wifi_init: udp mbox: 6[0m
+[0;32mI (841) wifi_init: tcp mbox: 6[0m
+[0;32mI (841) wifi_init: tcp tx win: 5760[0m
+[0;32mI (841) wifi_init: tcp rx win: 5760[0m
+[0;32mI (851) wifi_init: tcp mss: 1440[0m
+[0;32mI (851) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (851) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (881) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (961) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (991) wifi:mode : sta (e0:8c:fe:e6:3e:80)[0m
+[0;32mI (991) wifi:enable tsf[0m
+[0;32mI (991) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (991) WEB: Conectando a 'Aurelina Itaz'...[0m
+[1;31mE (1011) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (1011) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (1011) mqtt_client: Error transport connect[0m
+[0;33mW (1011) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (1021) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (1021) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (1031) mqtt_client: Client force reconnect requested[0m
+[1;31mE (1031) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (1041) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (1041) mqtt_client: Error transport connect[0m
+[0;33mW (1051) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (1051) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (1051) main_task: Returned from app_main()[0m
+[0;32mI (2541) MAIN: Reintentando MQTT (espera actual 2000 ms)[0m
+[0;32mI (2541) mqtt_client: Client force reconnect requested[0m
+[1;31mE (2541) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (2541) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (2551) mqtt_client: Error transport connect[0m
+[0;33mW (2551) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (2551) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (3411) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (5041) MAIN: Reintentando MQTT (espera actual 4000 ms)[0m
+[0;32mI (5041) mqtt_client: Client force reconnect requested[0m
+[1;31mE (5041) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (5041) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (5051) mqtt_client: Error transport connect[0m
+[0;33mW (5051) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (5051) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (5761) gpio: conflict found for GPIO[5][0m
+[1;31mE (5801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (5801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (5801) gpio: conflict found for GPIO[5][0m
+[1;31mE (5801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+5171,2026-12-06 22:48:08,CAFE,70.75,OK,CLARO,OK,0
+[0;33mW (5841) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (8261) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (9541) MAIN: Reintentando MQTT (espera actual 8000 ms)[0m
+[0;32mI (9541) mqtt_client: Client force reconnect requested[0m
+[1;31mE (9541) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (9541) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (9551) mqtt_client: Error transport connect[0m
+[0;33mW (9551) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (9551) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (10681) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (10761) TERMOCUPLAS: periodo cafe = 4950 ms[0m
+[0;33mW (10761) gpio: conflict found for GPIO[5][0m
+10171,2026-12-06 22:48:13,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (10801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (10801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (10801) gpio: conflict found for GPIO[5][0m
+[1;31mE (10801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (11061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+[0;33mW (11061) ROAST: ALERTA TAMBOR: tipo=4 temp=0.0 (rango 180-197)[0m
+10471,2026-12-06 22:48:14,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (13101) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (15521) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (15761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+15171,2026-12-06 22:48:18,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (15761) gpio: conflict found for GPIO[5][0m
+[1;31mE (15801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (15801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (15801) gpio: conflict found for GPIO[5][0m
+[1;31mE (15801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (17941) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (18041) MAIN: Reintentando MQTT (espera actual 16000 ms)[0m
+[0;32mI (18041) mqtt_client: Client force reconnect requested[0m
+[1;31mE (18041) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (18041) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (18051) mqtt_client: Error transport connect[0m
+[0;33mW (18051) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (18051) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (20361) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (20761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (20761) gpio: conflict found for GPIO[5][0m
+20171,2026-12-06 22:48:23,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (20801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (20801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (20801) gpio: conflict found for GPIO[5][0m
+[1;31mE (20801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (21061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+20471,2026-12-06 22:48:24,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (22781) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (25201) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (25761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+25171,2026-12-06 22:48:28,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (25761) gpio: conflict found for GPIO[5][0m
+[1;31mE (25801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (25801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (25801) gpio: conflict found for GPIO[5][0m
+[1;31mE (25801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (27621) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (30041) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (30761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (30761) gpio: conflict found for GPIO[5][0m
+30171,2026-12-06 22:48:33,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (30801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (30801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (30801) gpio: conflict found for GPIO[5][0m
+[1;31mE (30801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (31061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+30471,2026-12-06 22:48:34,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (32461) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (34051) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (34051) mqtt_client: Client force reconnect requested[0m
+[1;31mE (34051) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (34051) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (34061) mqtt_client: Error transport connect[0m
+[0;33mW (34061) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (34061) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (34881) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (35761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+35171,2026-12-06 22:48:38,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (35761) gpio: conflict found for GPIO[5][0m
+[1;31mE (35801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (35801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (35801) gpio: conflict found for GPIO[5][0m
+[1;31mE (35801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (37301) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (39721) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (40761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (40761) gpio: conflict found for GPIO[5][0m
+40171,2026-12-06 22:48:43,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (40801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (40801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (40801) gpio: conflict found for GPIO[5][0m
+[1;31mE (40801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (41061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+40471,2026-12-06 22:48:44,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (42141) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (44561) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (45761) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (45761) gpio: conflict found for GPIO[5][0m
+45171,2026-12-06 22:48:48,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (45801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (45801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (45801) gpio: conflict found for GPIO[5][0m
+[1;31mE (45801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (46981) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (49401) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (50761) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (50761) gpio: conflict found for GPIO[5][0m
+50171,2026-12-06 22:48:53,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (50801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (50801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (50801) gpio: conflict found for GPIO[5][0m
+[1;31mE (50801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (51061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+50471,2026-12-06 22:48:54,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (51821) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (54241) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (55761) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (55761) gpio: conflict found for GPIO[5][0m
+55171,2026-12-06 22:48:58,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (55801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (55801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (55801) gpio: conflict found for GPIO[5][0m
+[1;31mE (55801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (56661) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (59081) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (60761) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (60761) gpio: conflict found for GPIO[5][0m
+60171,2026-12-06 22:49:03,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (60801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (60801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (60801) gpio: conflict found for GPIO[5][0m
+[1;31mE (60801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (61061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+60471,2026-12-06 22:49:04,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (61501) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (63921) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (64551) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (64551) mqtt_client: Client force reconnect requested[0m
+[1;31mE (64551) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (64551) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (64561) mqtt_client: Error transport connect[0m
+[0;33mW (64561) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (64561) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (65761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (65761) gpio: conflict found for GPIO[5][0m
+65171,2026-12-06 22:49:08,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (65801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (65801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (65801) gpio: conflict found for GPIO[5][0m
+[1;31mE (65801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (66351) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (68771) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (70761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (70761) gpio: conflict found for GPIO[5][0m
+70171,2026-12-06 22:49:13,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (70801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (70801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (70801) gpio: conflict found for GPIO[5][0m
+[1;31mE (70801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (71061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+70471,2026-12-06 22:49:14,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (71191) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (73611) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (75761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (75761) gpio: conflict found for GPIO[5][0m
+75171,2026-12-06 22:49:18,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (75801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (75801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (75801) gpio: conflict found for GPIO[5][0m
+[1;31mE (75801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (76031) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (78451) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (80761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (80761) gpio: conflict found for GPIO[5][0m
+80171,2026-12-06 22:49:23,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (80801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (80801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (80801) gpio: conflict found for GPIO[5][0m
+[1;31mE (80801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (80871) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (81061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+80471,2026-12-06 22:49:24,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (83291) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (85711) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (85761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+85171,2026-12-06 22:49:28,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (85761) gpio: conflict found for GPIO[5][0m
+[1;31mE (85801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (85801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (85801) gpio: conflict found for GPIO[5][0m
+[1;31mE (85801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (88131) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (90551) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (90761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (90761) gpio: conflict found for GPIO[5][0m
+90171,2026-12-06 22:49:33,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (90801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (90801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (90801) gpio: conflict found for GPIO[5][0m
+[1;31mE (90801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (91061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+90471,2026-12-06 22:49:34,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (92971) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (95051) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (95051) mqtt_client: Client force reconnect requested[0m
+[1;31mE (95051) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (95051) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (95061) mqtt_client: Error transport connect[0m
+[0;33mW (95061) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (95061) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (95391) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (95761) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (95761) gpio: conflict found for GPIO[5][0m
+95171,2026-12-06 22:49:38,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (95801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (95801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (95801) gpio: conflict found for GPIO[5][0m
+[1;31mE (95801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (97811) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (100231) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (100761) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (100761) gpio: conflict found for GPIO[5][0m
+100171,2026-12-06 22:49:43,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (100801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (100801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (100801) gpio: conflict found for GPIO[5][0m
+[1;31mE (100801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (101061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+100471,2026-12-06 22:49:44,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (102651) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (105071) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (105761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+105171,2026-12-06 22:49:48,CAFE,70.75,OK,CLARO,OK,0
+[0;33mW (105761) gpio: conflict found for GPIO[5][0m
+[1;31mE (105801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (105801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (105801) gpio: conflict found for GPIO[5][0m
+[1;31mE (105801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (107491) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (109911) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (110761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (110761) gpio: conflict found for GPIO[5][0m
+110171,2026-12-06 22:49:53,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (110801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (110801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (110801) gpio: conflict found for GPIO[5][0m
+[1;31mE (110801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (111061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+110471,2026-12-06 22:49:54,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (112331) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (114751) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (115761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (115761) gpio: conflict found for GPIO[5][0m
+115171,2026-12-06 22:49:58,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (115801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (115801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (115801) gpio: conflict found for GPIO[5][0m
+[1;31mE (115801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (117171) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (119591) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (120761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (120761) gpio: conflict found for GPIO[5][0m
+120171,2026-12-06 22:50:03,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (120801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (120801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (120801) gpio: conflict found for GPIO[5][0m
+[1;31mE (120801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (121061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+120471,2026-12-06 22:50:04,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (122011) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (124431) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (125551) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (125551) mqtt_client: Client force reconnect requested[0m
+[1;31mE (125551) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (125551) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (125561) mqtt_client: Error transport connect[0m
+[0;33mW (125561) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (125561) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (125761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (125761) gpio: conflict found for GPIO[5][0m
+125171,2026-12-06 22:50:08,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (125801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (125801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (125801) gpio: conflict found for GPIO[5][0m
+[1;31mE (125801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (126851) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (129271) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (130761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (130761) gpio: conflict found for GPIO[5][0m
+130171,2026-12-06 22:50:13,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (130801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (130801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (130801) gpio: conflict found for GPIO[5][0m
+[1;31mE (130801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (131061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+130471,2026-12-06 22:50:14,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (131691) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (134111) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (135761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (135761) gpio: conflict found for GPIO[5][0m
+135171,2026-12-06 22:50:18,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (135801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (135801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (135801) gpio: conflict found for GPIO[5][0m
+[1;31mE (135801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (136531) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (138951) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (140761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (140761) gpio: conflict found for GPIO[5][0m
+140171,2026-12-06 22:50:23,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (140801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (140801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (140801) gpio: conflict found for GPIO[5][0m
+[1;31mE (140801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (141061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+140471,2026-12-06 22:50:24,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (141371) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (143791) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (145761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (145761) gpio: conflict found for GPIO[5][0m
+145171,2026-12-06 22:50:28,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (145801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (145801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (145801) gpio: conflict found for GPIO[5][0m
+[1;31mE (145801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (146211) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (148631) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (150761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (150761) gpio: conflict found for GPIO[5][0m
+150171,2026-12-06 22:50:33,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (150801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (150801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (150801) gpio: conflict found for GPIO[5][0m
+[1;31mE (150801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (151061) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (151061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+150470,2026-12-06 22:50:34,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (153481) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (155761) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (155761) gpio: conflict found for GPIO[5][0m
+155171,2026-12-06 22:50:38,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (155801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (155801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (155801) gpio: conflict found for GPIO[5][0m
+[1;31mE (155801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (155901) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (156051) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (156051) mqtt_client: Client force reconnect requested[0m
+[1;31mE (156051) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (156051) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (156061) mqtt_client: Error transport connect[0m
+[0;33mW (156061) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (156061) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (158321) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (160741) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (160761) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (160761) gpio: conflict found for GPIO[5][0m
+160171,2026-12-06 22:50:43,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (160801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (160801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (160801) gpio: conflict found for GPIO[5][0m
+[1;31mE (160801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (161061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+160471,2026-12-06 22:50:44,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (163161) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (165581) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (165761) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+165171,2026-12-06 22:50:48,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (165761) gpio: conflict found for GPIO[5][0m
+[1;31mE (165801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (165801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (165801) gpio: conflict found for GPIO[5][0m
+[1;31mE (165801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (168001) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (170421) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (170761) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (170761) gpio: conflict found for GPIO[5][0m
+170171,2026-12-06 22:50:53,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (170801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (170801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (170801) gpio: conflict found for GPIO[5][0m
+[1;31mE (170801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (171061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+170471,2026-12-06 22:50:54,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (172841) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (175261) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (175761) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+175171,2026-12-06 22:50:58,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (175761) gpio: conflict found for GPIO[5][0m
+[1;31mE (175801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (175801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (175801) gpio: conflict found for GPIO[5][0m
+[1;31mE (175801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (177681) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (180101) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (180761) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (180761) gpio: conflict found for GPIO[5][0m
+180171,2026-12-06 22:51:03,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (180801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (180801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (180801) gpio: conflict found for GPIO[5][0m
+[1;31mE (180801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (181061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+180471,2026-12-06 22:51:04,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (182521) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (184941) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (185761) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+185171,2026-12-06 22:51:08,CAFE,71.50,OK,CLARO,OK,0
+[0;33mW (185761) gpio: conflict found for GPIO[5][0m
+[1;31mE (185801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (185801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (185801) gpio: conflict found for GPIO[5][0m
+[1;31mE (185801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (186551) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (186551) mqtt_client: Client force reconnect requested[0m
+[1;31mE (186551) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (186551) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (186561) mqtt_client: Error transport connect[0m
+[0;33mW (186561) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (186561) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (187361) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (189781) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (190761) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (190761) gpio: conflict found for GPIO[5][0m
+190171,2026-12-06 22:51:13,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (190801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (190801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (190801) gpio: conflict found for GPIO[5][0m
+[1;31mE (190801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (191061) TERMOCUPLAS: TAMBOR: termocupla desconectada[0m
+190471,2026-12-06 22:51:14,TAMBOR,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA TAMBOR (0.0 C)
+[0;33mW (192201) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (194621) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (195761) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (195761) gpio: conflict found for GPIO[5][0m
+195171,2026-12-06 22:51:18,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (195801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (195801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (195801) gpio: conflict found for GPIO[5][0m
+[1;31mE (195801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (197041) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (199461) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (200761) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (200761) gpio: conflict found for GPIO[5][0m
+200171,2026-12-06 22:51:23,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (200801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (200801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (200801) gpio: conflict found for GPIO[5][0m
+[1;31mE (200801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+200471,2026-12-06 22:51:24,TAMBOR,71.00,OK,CLARO,OK,0
+[0;33mW (201881) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (204301) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (205761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (205761) gpio: conflict found for GPIO[5][0m
+205171,2026-12-06 22:51:28,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (205801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (205801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (205801) gpio: conflict found for GPIO[5][0m
+[1;31mE (205801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (206721) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (209141) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (210761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (210761) gpio: conflict found for GPIO[5][0m
+210171,2026-12-06 22:51:33,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (210801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (210801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (210801) gpio: conflict found for GPIO[5][0m
+[1;31mE (210801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+210471,2026-12-06 22:51:34,TAMBOR,70.75,OK,CLARO,OK,0
+[0;33mW (211561) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (213981) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (215761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (215761) gpio: conflict found for GPIO[5][0m
+215171,2026-12-06 22:51:38,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (215801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (215801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (215801) gpio: conflict found for GPIO[5][0m
+[1;31mE (215801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (216401) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (217051) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (217051) mqtt_client: Client force reconnect requested[0m
+[1;31mE (217051) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (217051) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (217061) mqtt_client: Error transport connect[0m
+[0;33mW (217061) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (217061) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (218831) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (220761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (220761) gpio: conflict found for GPIO[5][0m
+220171,2026-12-06 22:51:43,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (220801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (220801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (220801) gpio: conflict found for GPIO[5][0m
+[1;31mE (220801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+220471,2026-12-06 22:51:44,TAMBOR,71.50,OK,CLARO,OK,0
+[0;33mW (221251) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (223671) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (225761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (225761) gpio: conflict found for GPIO[5][0m
+225171,2026-12-06 22:51:48,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (225801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (225801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (225801) gpio: conflict found for GPIO[5][0m
+[1;31mE (225801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (226091) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (228511) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (230761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (230761) gpio: conflict found for GPIO[5][0m
+230171,2026-12-06 22:51:53,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (230801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (230801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (230801) gpio: conflict found for GPIO[5][0m
+[1;31mE (230801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (230931) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+230471,2026-12-06 22:51:54,TAMBOR,71.50,OK,CLARO,OK,0
+[0;33mW (233351) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (235761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+235171,2026-12-06 22:51:58,CAFE,72.50,OK,CLARO,OK,0
+[0;33mW (235761) gpio: conflict found for GPIO[5][0m
+[0;33mW (235771) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[1;31mE (235801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (235801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (235801) gpio: conflict found for GPIO[5][0m
+[1;31mE (235801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (238191) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (240611) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (240761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (240761) gpio: conflict found for GPIO[5][0m
+240171,2026-12-06 22:52:03,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (240801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (240801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (240801) gpio: conflict found for GPIO[5][0m
+[1;31mE (240801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+240471,2026-12-06 22:52:04,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (243031) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (245451) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (245761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+245171,2026-12-06 22:52:08,CAFE,72.00,OK,CLARO,OK,0
+[0;33mW (245761) gpio: conflict found for GPIO[5][0m
+[1;31mE (245801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (245801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (245801) gpio: conflict found for GPIO[5][0m
+[1;31mE (245801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (247551) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (247551) mqtt_client: Client force reconnect requested[0m
+[1;31mE (247551) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (247551) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (247561) mqtt_client: Error transport connect[0m
+[0;33mW (247561) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (247561) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (247871) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (250291) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (250761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (250761) gpio: conflict found for GPIO[5][0m
+250171,2026-12-06 22:52:13,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (250801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (250801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (250801) gpio: conflict found for GPIO[5][0m
+[1;31mE (250801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+250471,2026-12-06 22:52:14,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (252711) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (255131) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (255761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+255171,2026-12-06 22:52:18,CAFE,72.00,OK,CLARO,OK,0
+[0;33mW (255761) gpio: conflict found for GPIO[5][0m
+[1;31mE (255801) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (255801) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (255801) gpio: conflict found for GPIO[5][0m
+[1;31mE (255801) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;33mW (257551) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (259971) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (260761) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (2

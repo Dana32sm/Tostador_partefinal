@@ -1,0 +1,81 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\TostadorPart2.elf C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM3 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM3 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x40080400: _invalid_pc_placeholder at C:/esp/v6.1/esp-idf/components/xtensa/xtensa_vectors.S:2259
+--- 0x40080644: call_start_cpu0 at C:/esp/v6.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+[1;31m--- ERROR:[0m ClearCommError failed (PermissionError(13, 'Acceso denegado.', None, 5))
+--- Waiting for the device to reconnect.......................................................................................
+--- 0x40080400: _invalid_pc_placeholder at C:/esp/v6.1/esp-idf/components/xtensa/xtensa_vectors.S:2259
+--- 0x40080644: call_start_cpu0 at C:/esp/v6.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40085a92: esp_crosscore_isr at C:/esp/v6.1/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40084e69: _xt_lowint1 at C:/esp/v6.1/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x40083631: esp_timer_impl_get_counter_reg at C:/esp/v6.1/esp-idf/components/esp_timer/src/esp_timer_impl_lac.c:103
+--- 0x4008365f: esp_timer_impl_get_time at C:/esp/v6.1/esp-idf/components/esp_timer/src/esp_timer_impl_lac.c:128
+--- 0x400e97ed: poll_data_token at C:/esp/v6.1/esp-idf/components/esp_driver_sdspi/src/sdspi_host.c:686
+--- 0x400e9ac5: start_command_read_blocks at C:/esp/v6.1/esp-idf/components/esp_driver_sdspi/src/sdspi_host.c:803
+--- 0x400e9f8a: sdspi_host_start_command at C:/esp/v6.1/esp-idf/components/esp_driver_sdspi/src/sdspi_host.c:531
+--- 0x400ea28f: sdspi_host_do_transaction at C:/esp/v6.1/esp-idf/components/esp_driver_sdspi/src/sdspi_transaction.c:153
+--- 0x401849d5: sdmmc_send_cmd at C:/esp/v6.1/esp-idf/components/sdmmc/sdmmc_cmd.c:58
+--- 0x400eb71c: sdmmc_read_sectors_dma at C:/esp/v6.1/esp-idf/components/sdmmc/sdmmc_cmd.c:739
+--- 0x400eb7dd: sdmmc_read_sectors at C:/esp/v6.1/esp-idf/components/sdmmc/sdmmc_cmd.c:659
+--- 0x400e7dcc: ff_sdmmc_read at C:/esp/v6.1/esp-idf/components/fatfs/diskio/diskio_sdmmc.c:55
+--- 0x400e4586: ff_disk_read at C:/esp/v6.1/esp-idf/components/fatfs/diskio/diskio.c:97
+--- 0x400e4849: move_window at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:1094
+--- 0x400e4f4d: get_fat at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:1210
+--- 0x400e5062: create_chain at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:1556
+--- 0x400e69c5: f_lseek at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:4714
+--- 0x400e8298: vfs_fat_lseek at C:/esp/v6.1/esp-idf/components/fatfs/vfs/vfs_fat.c:686
+--- 0x400dceb3: esp_vfs_lseek at C:/esp/v6.1/esp-idf/components/vfs/vfs_calls.c:90
+--- 0x400d7ace: lseek at C:/esp/v6.1/esp-idf/components/esp_libc/src/syscalls.c:56
+--- 0x40180bee: bufio_lseek at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/stdio_private.h:196(inlined by) __bufio_seek at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/bufio.c:274
+--- 0x4018113d: fseek at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/fseek.c:50
+--- 0x400e0917: asegurar_salto_final at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:44
+--- 0x400e0aa0: indexar at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:89
+--- 0x400e0b8e: montar at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:111
+--- 0x400e0bf1: intentar_montar at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:143
+--- 0x400e0f7f: vTaskSdWriter at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:205
+--- 0x4018f48e: vPortTaskWrapper at C:/esp/v6.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:147
+[1;31m--- ERROR:[0m ClearCommError failed (PermissionError(13, 'Acceso denegado.', None, 5))
+--- Waiting for the device to reconnect.................--- NOTE: To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.
+....--- NOTE: To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.
+--- NOTE: To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.
+.....................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+--- 0x40080400: _invalid_pc_placeholder at C:/esp/v6.1/esp-idf/components/xtensa/xtensa_vectors.S:2259
+--- 0x40080644: call_start_cpu0 at C:/esp/v6.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+[1;33m--- WARNING:[0m Checksum mismatch between flashed and built applications. Checksum of built application is 5e356b607ad7bedc20232adc32cda651393c7674f59a771cf65b0607eb4f9425
+--- 0x400f3dc6: task_wdt_timeout_handling at C:/esp/v6.1/esp-idf/components/esp_system/task_wdt/task_wdt.c:436
+--- 0x400f41d0: task_wdt_isr at C:/esp/v6.1/esp-idf/components/esp_system/task_wdt/task_wdt.c:509
+--- 0x40084e69: _xt_lowint1 at C:/esp/v6.1/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400d89cb: uart_ll_get_txfifo_len at C:/esp/v6.1/esp-idf/components/esp_hal_uart/esp32/include/hal/uart_ll.h:517(inlined by) uart_tx_char at C:/esp/v6.1/esp-idf/components/esp_driver_uart/src/uart_vfs.c:191
+--- 0x400d8c90: uart_write at C:/esp/v6.1/esp-idf/components/esp_driver_uart/src/uart_vfs.c:246
+--- 0x400d3479: console_write at C:/esp/v6.1/esp-idf/components/esp_stdio/stdio_vfs.c:180
+--- 0x400dce4d: esp_vfs_write at C:/esp/v6.1/esp-idf/components/vfs/vfs_calls.c:77
+--- 0x400d7ab6: write at C:/esp/v6.1/esp-idf/components/esp_libc/src/syscalls.c:51
+--- 0x40188d65: bufio_write at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/stdio_private.h:183(inlined by) __bufio_flush_locked at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/bufio.c:62
+--- 0x40180b2a: __bufio_put at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/bufio.c:187
+--- 0x4018184d: vfprintf at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/vfprintf.c:581
+--- 0x40182d57: vprintf at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/vprintf.c:38
+--- 0x4008ff27: esp_log_va at C:/esp/v6.1/esp-idf/components/log/src/log.c:43(inlined by) esp_log at C:/esp/v6.1/esp-idf/components/log/src/log.c:88
+--- 0x400e7d95: ff_sdmmc_write at C:/esp/v6.1/esp-idf/components/fatfs/diskio/diskio_sdmmc.c:69
+--- 0x400e45a6: ff_disk_write at C:/esp/v6.1/esp-idf/components/fatfs/diskio/diskio.c:101
+--- 0x400e47f0: sync_window at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:1067
+--- 0x400e4838: move_window at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:1091
+--- 0x400e4f4d: get_fat at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:1210
+--- 0x400e50a0: create_chain at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:1595
+--- 0x400e69c5: f_lseek at C:/esp/v6.1/esp-idf/components/fatfs/src/ff.c:4714
+--- 0x400e8298: vfs_fat_lseek at C:/esp/v6.1/esp-idf/components/fatfs/vfs/vfs_fat.c:686
+--- 0x400dceb3: esp_vfs_lseek at C:/esp/v6.1/esp-idf/components/vfs/vfs_calls.c:90
+--- 0x400d7ace: lseek at C:/esp/v6.1/esp-idf/components/esp_libc/src/syscalls.c:56
+--- 0x40180bee: bufio_lseek at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/stdio_private.h:196(inlined by) __bufio_seek at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/bufio.c:274
+--- 0x4018113d: fseek at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/fseek.c:50
+--- 0x400e0917: asegurar_salto_final at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:44
+--- 0x400e0aa0: indexar at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:89
+--- 0x400e0b8e: montar at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:111
+--- 0x400e0e4f: sd_logger_init at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/sd_logger.c:117
+--- 0x400df0d0: app_main at C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/main/main.c:251
+--- 0x400d6f4f: main_task at C:/esp/v6.1/esp-idf/components/freertos/app_startup.c:206
+--- 0x4018f48e: vPortTaskWrapper at C:/esp/v6.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:147
+[1;31m--- ERROR:[0m ClearCommError failed (PermissionError(13, 'Acceso denegado.', None, 5))
+--- Waiting for the device to reconnect..........................................................................................................................................

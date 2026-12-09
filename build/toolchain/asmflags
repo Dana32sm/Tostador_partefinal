@@ -1,0 +1,6 @@
+-Wno-frame-address
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=C:/Users/USUARIO/Downloads/TostadorPart2/TostadorPart2/build/specs/picolibc.specs"

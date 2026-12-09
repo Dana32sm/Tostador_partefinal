@@ -1,0 +1,376 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\TostadorPart2.elf C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM3'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  6 2026 17:23:55[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2bd88h (179592) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=0003bdb0 vaddr=3ffb0000 size=04268h ( 17000) load[0m
+[0;32mI (157) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=c389ch (800924) map[0m
+[0;32mI (442) esp_image: segment 3: paddr=001038c4 vaddr=3ffb4268 size=006a8h (  1704) load[0m
+[0;32mI (443) esp_image: segment 4: paddr=00103f74 vaddr=40080000 size=18934h (100660) load[0m
+[0;32mI (488) esp_image: segment 5: paddr=0011c8b0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[0;32mI (511) cpu_start: Multicore app[0m
+[0;32mI (519) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (519) cpu_start: Pro cpu start user code[0m
+[0;32mI (519) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (521) app_init: Application information:[0m
+[0;32mI (525) app_init: Project name:     TostadorPart2[0m
+[0;32mI (529) app_init: App version:      1[0m
+[0;32mI (533) app_init: Compile time:     Dec  6 2026 17:47:36[0m
+[0;32mI (538) app_init: ELF file SHA256:  1f65705ac...[0m
+[0;32mI (542) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (546) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (550) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (554) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (558) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (564) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (569) heap_init: At 3FFBF680 len 00020980 (130 KiB): DRAM[0m
+[0;32mI (574) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (580) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (585) heap_init: At 40098934 len 000076CC (29 KiB): IRAM[0m
+[0;32mI (592) spi_flash: detected chip: generic[0m
+[0;32mI (594) spi_flash: flash io: dio[0m
+[0;33mW (597) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (611) main_task: Started on CPU0[0m
+[0;32mI (611) main_task: Calling app_main()[0m
+[0;32mI (641) DS3231: RTC listo (OSF=1, hora NO confiable aun)[0m
+[0;32mI (651) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (691) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;32mI (731) SD: Archivo activo /sdcard/L0000001.TXT, ultimo seq en SD = 19[0m
+[0;32mI (731) MAIN: Cursor: archivo=1 off=0 ultimo seq confirmado=0[0m
+[0;33mW (731) DS3231: OSF activo: hora no confiable hasta SNTP[0m
+[0;32mI (751) wifi:wifi driver task: 3ffd086c, prio:23, stack:6656, core=0[0m
+[0;32mI (761) wifi:wifi firmware version: e12a754[0m
+[0;32mI (761) wifi:wifi certification version: v7.0[0m
+[0;32mI (761) wifi:config NVS flash: enabled[0m
+[0;32mI (761) wifi:config nano formatting: disabled[0m
+[0;32mI (771) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (771) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (781) wifi:Init management short buffer num: 32[0m
+[0;32mI (781) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (781) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (791) wifi:Init static rx buffer num: 10[0m
+[0;32mI (791) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (801) wifi_init: rx ba win: 6[0m
+[0;32mI (801) wifi_init: accept mbox: 6[0m
+[0;32mI (801) wifi_init: tcpip mbox: 32[0m
+[0;32mI (801) wifi_init: udp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp tx win: 5760[0m
+[0;32mI (811) wifi_init: tcp rx win: 5760[0m
+[0;32mI (821) wifi_init: tcp mss: 1440[0m
+[0;32mI (821) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (821) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (831) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (911) wifi:mode : sta (e0:8c:fe:e6:3e:80)[0m
+[0;32mI (921) wifi:enable tsf[0m
+[0;32mI (921) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (921) WEB: Conectando a 'Aurelina Itaz'...[0m
+[1;31mE (931) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (941) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (941) mqtt_client: Error transport connect[0m
+[0;33mW (941) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (941) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (951) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (951) mqtt_client: Client force reconnect requested[0m
+[1;31mE (961) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (961) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (971) mqtt_client: Error transport connect[0m
+[0;33mW (971) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (971) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (981) main_task: Returned from app_main()[0m
+[0;32mI (2471) MAIN: Reintentando MQTT (espera actual 2000 ms)[0m
+[0;32mI (2471) mqtt_client: Client force reconnect requested[0m
+[1;31mE (2471) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (2471) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (2481) mqtt_client: Error transport connect[0m
+[0;33mW (2481) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (2481) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (3341) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (4971) MAIN: Reintentando MQTT (espera actual 4000 ms)[0m
+[0;32mI (4971) mqtt_client: Client force reconnect requested[0m
+[1;31mE (4971) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (4971) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (4981) mqtt_client: Error transport connect[0m
+[0;33mW (4981) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (4981) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+5140,2026-12-06 23:21:54,CAFE,84.75,OK,CLARO,OK,0
+[0;33mW (5761) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (8181) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (9471) MAIN: Reintentando MQTT (espera actual 8000 ms)[0m
+[0;32mI (9471) mqtt_client: Client force reconnect requested[0m
+[1;31mE (9471) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (9471) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (9481) mqtt_client: Error transport connect[0m
+[0;33mW (9481) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (9481) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (10601) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (10731) TERMOCUPLAS: periodo cafe = 5003 ms[0m
+10140,2026-12-06 23:21:59,CAFE,86.75,OK,CLARO,OK,0
+10440,2026-12-06 23:22:00,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (13031) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (15451) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (15731) TERMOCUPLAS: periodo cafe = 4997 ms[0m
+15140,2026-12-06 23:22:04,CAFE,82.25,OK,CLARO,OK,0
+[0;33mW (17871) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (17971) MAIN: Reintentando MQTT (espera actual 16000 ms)[0m
+[0;32mI (17971) mqtt_client: Client force reconnect requested[0m
+[1;31mE (17971) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (17971) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (17981) mqtt_client: Error transport connect[0m
+[0;33mW (17981) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (17981) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (20291) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (20731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+20140,2026-12-06 23:22:09,CAFE,79.50,OK,CLARO,OK,0
+20440,2026-12-06 23:22:10,TAMBOR,72.00,OK,CLARO,OK,0
+[0;33mW (22711) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (25131) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (25731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;33mW (25731) ROAST: ALERTA CAFE: tipo=4 temp=0.0 (rango 180-197)[0m
+[0;32mI (25731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+25140,2026-12-06 23:22:14,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (27551) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (29971) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (30731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (30731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+30140,2026-12-06 23:22:19,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+30440,2026-12-06 23:22:20,TAMBOR,72.50,OK,CLARO,OK,0
+[0;33mW (32391) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (34471) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (34471) mqtt_client: Client force reconnect requested[0m
+[1;31mE (34471) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (34471) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (34481) mqtt_client: Error transport connect[0m
+[0;33mW (34481) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (34481) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (34811) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (35731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+35140,2026-12-06 23:22:24,CAFE,77.00,OK,CLARO,OK,0
+[0;33mW (37231) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (39651) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (40731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+40140,2026-12-06 23:22:29,CAFE,75.00,OK,CLARO,OK,0
+40440,2026-12-06 23:22:30,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (42071) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (44491) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (45731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+45140,2026-12-06 23:22:34,CAFE,88.00,OK,CLARO,OK,0
+[0;33mW (46911) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (49331) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (50731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;33mW (50731) ROAST: ALERTA CAFE: tipo=4 temp=0.0 (rango 180-197)[0m
+[0;32mI (50731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+50140,2026-12-06 23:22:39,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+50440,2026-12-06 23:22:40,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (51751) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (54181) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (55731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+55140,2026-12-06 23:22:44,CAFE,178.75,OK,CLARO,OK,0
+[0;33mW (56601) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (59021) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (60731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;33mW (60731) ROAST: ALERTA CAFE: tipo=4 temp=0.0 (rango 180-197)[0m
+[0;32mI (60731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+60140,2026-12-06 23:22:49,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+60440,2026-12-06 23:22:50,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (61441) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (63861) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (64471) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (64471) mqtt_client: Client force reconnect requested[0m
+[1;31mE (64471) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (64471) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (64481) mqtt_client: Error transport connect[0m
+[0;33mW (64481) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (64481) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (65731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (65731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+65140,2026-12-06 23:22:54,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (66281) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (68701) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (70731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+70140,2026-12-06 23:22:59,CAFE,114.50,OK,CLARO,OK,0
+70440,2026-12-06 23:23:00,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (71121) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (73541) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (75731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+75140,2026-12-06 23:23:04,CAFE,131.25,OK,CLARO,OK,0
+[0;33mW (75961) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (78381) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (80731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+80140,2026-12-06 23:23:09,CAFE,108.00,OK,CLARO,OK,0
+[0;33mW (80801) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+80440,2026-12-06 23:23:10,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (83221) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (85641) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (85731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;33mW (85731) ROAST: ALERTA CAFE: tipo=4 temp=0.0 (rango 180-197)[0m
+[0;32mI (85731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+85140,2026-12-06 23:23:14,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+[0;33mW (88061) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (90481) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (90731) TERMOCUPLAS: CAFE: termocupla desconectada[0m
+[0;32mI (90731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+90140,2026-12-06 23:23:19,CAFE,0.00,TERMOCUPLA DESCONECTADA,CLARO,DESCONECTADA,0
+!!! ALERTA CAFE (0.0 C)
+90440,2026-12-06 23:23:20,TAMBOR,72.50,OK,CLARO,OK,0
+[0;33mW (92911) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (94981) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (94981) mqtt_client: Client force reconnect requested[0m
+[1;31mE (94981) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (94981) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (94991) mqtt_client: Error transport connect[0m
+[0;33mW (94991) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (94991) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (95331) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (95731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+95140,2026-12-06 23:23:24,CAFE,84.25,OK,CLARO,OK,0
+[0;33mW (97751) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (100171) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (100731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+100140,2026-12-06 23:23:29,CAFE,78.00,OK,CLARO,OK,0
+100440,2026-12-06 23:23:30,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (101041) SD: tiempo de escritura SD: prom=10318 us max=14568 us (n=30)[0m
+[0;33mW (102591) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (105011) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (105731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+105140,2026-12-06 23:23:34,CAFE,76.00,OK,CLARO,OK,0
+[0;33mW (107431) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (109851) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (110731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+110140,2026-12-06 23:23:39,CAFE,77.50,OK,CLARO,OK,0
+110440,2026-12-06 23:23:40,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (112271) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (114691) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (115731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+115140,2026-12-06 23:23:44,CAFE,81.75,OK,CLARO,OK,0
+[0;33mW (117111) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (119531) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (120731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+120140,2026-12-06 23:23:49,CAFE,84.00,OK,CLARO,OK,0
+120440,2026-12-06 23:23:50,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (121951) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (124371) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (125481) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (125481) mqtt_client: Client force reconnect requested[0m
+[1;31mE (125481) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (125481) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (125491) mqtt_client: Error transport connect[0m
+[0;33mW (125491) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (125491) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (125731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+125140,2026-12-06 23:23:54,CAFE,81.00,OK,CLARO,OK,0
+[0;33mW (126791) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (129211) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (130731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+130140,2026-12-06 23:23:59,CAFE,80.00,OK,CLARO,OK,0
+130440,2026-12-06 23:24:00,TAMBOR,72.00,OK,CLARO,OK,0
+[0;33mW (131631) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (134051) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (135731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+135140,2026-12-06 23:24:04,CAFE,75.25,OK,CLARO,OK,0
+[0;33mW (136481) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (138901) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (140731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+140140,2026-12-06 23:24:09,CAFE,74.25,OK,CLARO,OK,0
+140440,2026-12-06 23:24:10,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (141321) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (143741) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (145731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+145140,2026-12-06 23:24:14,CAFE,74.75,OK,CLARO,OK,0
+[0;33mW (146161) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (148581) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (150731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+150140,2026-12-06 23:24:19,CAFE,75.50,OK,CLARO,OK,0
+[0;33mW (151001) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+150440,2026-12-06 23:24:20,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (153421) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (155731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+155140,2026-12-06 23:24:24,CAFE,76.00,OK,CLARO,OK,0
+[0;33mW (155841) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (155991) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (155991) mqtt_client: Client force reconnect requested[0m
+[1;31mE (155991) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (155991) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (156001) mqtt_client: Error transport connect[0m
+[0;33mW (156001) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (156001) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (158261) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (160681) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (160731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+160140,2026-12-06 23:24:29,CAFE,75.75,OK,CLARO,OK,0
+160440,2026-12-06 23:24:30,TAMBOR,72.50,OK,CLARO,OK,0
+[0;33mW (163101) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (165521) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (165731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+165140,2026-12-06 23:24:34,CAFE,75.25,OK,CLARO,OK,0
+[0;33mW (167941) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (170361) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (170731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+170140,2026-12-06 23:24:39,CAFE,75.25,OK,CLARO,OK,0
+170440,2026-12-06 23:24:40,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (172791) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (175211) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (175731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+175140,2026-12-06 23:24:44,CAFE,75.50,OK,CLARO,OK,0
+[0;33mW (177631) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (180051) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (180731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+180140,2026-12-06 23:24:49,CAFE,76.50,OK,CLARO,OK,0
+180440,2026-12-06 23:24:50,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (182471) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (184891) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (185731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+185140,2026-12-06 23:24:54,CAFE,75.75,OK,CLARO,OK,0
+[0;32mI (186491) MAIN: Reintentando MQTT (espera actual 30000 ms)[0m
+[0;32mI (186491) mqtt_client: Client force reconnect requested[0m
+[1;31mE (186491) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (186491) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (186501) mqtt_client: Error transport connect[0m
+[0;33mW (186501) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (186501) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;33mW (187311) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (189731) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (190731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+190140,2026-12-06 23:24:59,CAFE,75.00,OK,CLARO,OK,0
+190440,2026-12-06 23:25:00,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (192151) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (194571) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (195731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+195140,2026-12-06 23:25:04,CAFE,73.75,OK,CLARO,OK,0
+[0;33mW (196991) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;33mW (199411) WEB: Sin conexion con 'Aurelina Itaz', reintentando...[0m
+[0;32mI (200731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+200140,2026-12-06 23:25:09,CAFE,74.50,OK,CLARO,OK,0
+200440,2026-12-06 23:25:10,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (201031) SD: tiempo de escritura SD: prom=9882 us max=12922 us (n=30)[0m
+[0;33mW (201831)

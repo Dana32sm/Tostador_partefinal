@@ -1,0 +1,270 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\TostadorPart2.elf C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  6 2026 17:23:55[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2bd88h (179592) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=0003bdb0 vaddr=3ffb0000 size=04268h ( 17000) load[0m
+[0;32mI (157) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=c389ch (800924) map[0m
+[0;32mI (442) esp_image: segment 3: paddr=001038c4 vaddr=3ffb4268 size=006a8h (  1704) load[0m
+[0;32mI (443) esp_image: segment 4: paddr=00103f74 vaddr=40080000 size=18934h (100660) load[0m
+[0;32mI (488) esp_image: segment 5: paddr=0011c8b0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[0;32mI (511) cpu_start: Multicore app[0m
+[0;32mI (519) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (519) cpu_start: Pro cpu start user code[0m
+[0;32mI (519) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (521) app_init: Application information:[0m
+[0;32mI (525) app_init: Project name:     TostadorPart2[0m
+[0;32mI (529) app_init: App version:      1[0m
+[0;32mI (533) app_init: Compile time:     Dec  7 2026 10:23:30[0m
+[0;32mI (538) app_init: ELF file SHA256:  3ef614f1e...[0m
+[0;32mI (542) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (546) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (550) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (554) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (558) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (564) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (569) heap_init: At 3FFBF680 len 00020980 (130 KiB): DRAM[0m
+[0;32mI (574) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (580) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (585) heap_init: At 40098934 len 000076CC (29 KiB): IRAM[0m
+[0;32mI (592) spi_flash: detected chip: generic[0m
+[0;32mI (594) spi_flash: flash io: dio[0m
+[0;33mW (597) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (611) main_task: Started on CPU0[0m
+[0;32mI (611) main_task: Calling app_main()[0m
+[0;32mI (641) DS3231: RTC listo (OSF=0, hora confiable)[0m
+[0;32mI (651) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (691) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;32mI (731) SD: Archivo activo /sdcard/L0000001.TXT, ultimo seq en SD = 401[0m
+[0;32mI (731) MAIN: Cursor: archivo=1 off=71501 ultimo seq confirmado=400[0m
+[0;32mI (751) wifi:wifi driver task: 3ffd088c, prio:23, stack:6656, core=0[0m
+[0;32mI (761) wifi:wifi firmware version: e12a754[0m
+[0;32mI (761) wifi:wifi certification version: v7.0[0m
+[0;32mI (761) wifi:config NVS flash: enabled[0m
+[0;32mI (761) wifi:config nano formatting: disabled[0m
+[0;32mI (771) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (771) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (771) wifi:Init management short buffer num: 32[0m
+[0;32mI (781) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (781) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (791) wifi:Init static rx buffer num: 10[0m
+[0;32mI (791) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (801) wifi_init: rx ba win: 6[0m
+[0;32mI (801) wifi_init: accept mbox: 6[0m
+[0;32mI (801) wifi_init: tcpip mbox: 32[0m
+[0;32mI (801) wifi_init: udp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp tx win: 5760[0m
+[0;32mI (811) wifi_init: tcp rx win: 5760[0m
+[0;32mI (821) wifi_init: tcp mss: 1440[0m
+[0;32mI (821) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (821) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (831) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (911) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (941) wifi:mode : sta (e0:8c:fe:e6:3e:80)[0m
+[0;32mI (941) wifi:enable tsf[0m
+[0;32mI (941) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (941) WEB: Conectando a 'TP-LINK_DDAE'...[0m
+[0;32mI (961) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (961) mqtt_client: Client force reconnect requested[0m
+[0;32mI (961) main_task: Returned from app_main()[0m
+[1;31mE (961) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (971) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (971) mqtt_client: Error transport connect[0m
+[0;32mI (971) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0W (971) MAIN: MQTT_EVENT_ERROR[0m
+
+[0;33mW (981) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (991) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1001) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1011) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1031) wifi:connected with TP-LINK_DDAE, aid = 11, channel 6, BW20, bssid = 50:c7:bf:d8:61:12[0m
+[0;32mI (1031) wifi:security: WPA2-PSK, phy: bgn, rssi: -53, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (1041) wifi:pm start, type: 0[0m
+
+[0;32mI (1041) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1071) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1071) wifi:<ba-add>idx:0 (ifx:0, 50:c7:bf:d8:61:12), tid:0, ssn:0, winSize:64[0m
+[0;32mI (2081) esp_netif_handlers: sta ip: 192.168.128.71, mask: 255.255.255.0, gw: 192.168.128.1[0m
+[0;32mI (2081) WEB: Conectado. Abre en el navegador: http://192.168.128.71[0m
+[0;32mI (2461) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (2461) mqtt_client: Client force reconnect requested[0m
+[0;32mI (2501) MAIN: MQTT conectado[0m
+[0;32mI (3131) wifi:<ba-add>idx:1 (ifx:0, 50:c7:bf:d8:61:12), tid:1, ssn:0, winSize:64[0m
+[0;32mI (3131) WEB: SNTP sincronizado (epoch=1796666014): se ajustara el DS3231[0m
+[0;32mI (3731) DS3231: SNTP: RTC ajustado. antes=1796666014 ahora=1796666015 delta=+1 s[0m
+5140,2026-12-07 17:53:35,CAFE,73.25,OK,CLARO,OK,0
+[0;32mI (10731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+10140,2026-12-07 17:53:40,CAFE,73.00,OK,CLARO,OK,0
+10440,2026-12-07 17:53:42,TAMBOR,73.25,OK,CLARO,OK,0
+[0;32mI (15731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+15140,2026-12-07 17:53:45,CAFE,73.75,OK,CLARO,OK,0
+[0;32mI (20731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+20140,2026-12-07 17:53:50,CAFE,73.00,OK,CLARO,OK,0
+20440,2026-12-07 17:53:52,TAMBOR,73.50,OK,CLARO,OK,0
+[0;32mI (25731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+25140,2026-12-07 17:53:55,CAFE,73.50,OK,CLARO,OK,0
+[0;32mI (30731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+30140,2026-12-07 17:54:00,CAFE,73.50,OK,CLARO,OK,0
+30440,2026-12-07 17:54:02,TAMBOR,73.25,OK,CLARO,OK,0
+[0;32mI (35731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+35140,2026-12-07 17:54:05,CAFE,73.75,OK,CLARO,OK,0
+[0;32mI (40731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+40140,2026-12-07 17:54:10,CAFE,73.75,OK,CLARO,OK,0
+40440,2026-12-07 17:54:12,TAMBOR,73.00,OK,CLARO,OK,0
+[0;32mI (45731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+45140,2026-12-07 17:54:15,CAFE,73.50,OK,CLARO,OK,0
+[0;32mI (50731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+50140,2026-12-07 17:54:20,CAFE,73.25,OK,CLARO,OK,0
+50440,2026-12-07 17:54:22,TAMBOR,73.50,OK,CLARO,OK,0
+[0;32mI (55731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+55140,2026-12-07 17:54:25,CAFE,73.50,OK,CLARO,OK,0
+[0;32mI (60731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+60140,2026-12-07 17:54:30,CAFE,73.25,OK,CLARO,OK,0
+60440,2026-12-07 17:54:32,TAMBOR,73.25,OK,CLARO,OK,0
+[0;32mI (65731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+65140,2026-12-07 17:54:35,CAFE,73.50,OK,CLARO,OK,0
+[0;32mI (70731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+70140,2026-12-07 17:54:40,CAFE,73.50,OK,CLARO,OK,0
+70440,2026-12-07 17:54:42,TAMBOR,73.25,OK,CLARO,OK,0
+[0;32mI (75731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+75140,2026-12-07 17:54:45,CAFE,73.75,OK,CLARO,OK,0
+[0;32mI (80731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+80140,2026-12-07 17:54:50,CAFE,73.50,OK,CLARO,OK,0
+80440,2026-12-07 17:54:52,TAMBOR,73.25,OK,CLARO,OK,0
+[0;32mI (85731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+85140,2026-12-07 17:54:55,CAFE,73.75,OK,CLARO,OK,0
+[0;32mI (90731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+90140,2026-12-07 17:55:00,CAFE,73.50,OK,CLARO,OK,0
+90440,2026-12-07 17:55:01,TAMBOR,73.00,OK,CLARO,OK,0
+[0;32mI (95731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+95140,2026-12-07 17:55:05,CAFE,73.75,OK,CLARO,OK,0
+[0;32mI (100731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+100140,2026-12-07 17:55:10,CAFE,73.75,OK,CLARO,OK,0
+100440,2026-12-07 17:55:11,TAMBOR,73.50,OK,CLARO,OK,0
+[0;32mI (101041) SD: tiempo de escritura SD: prom=14485 us max=17288 us (n=30)[0m
+[0;32mI (105731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+105140,2026-12-07 17:55:15,CAFE,75.25,OK,CLARO,OK,0
+[0;32mI (105791) ROAST: Inicio tueste CLARO (motor ON)[0m
+[0;32mI (110731) ROAST: Calefactor ENCENDIDO[0m
+[0;32mI (110731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+110140,2026-12-07 17:55:20,CAFE,73.50,OK,CLARO,CALENTANDO,4
+110440,2026-12-07 17:55:21,TAMBOR,72.50,OK,CLARO,CALENTANDO,5
+[0;32mI (115731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+115140,2026-12-07 17:55:25,CAFE,73.25,OK,CLARO,CALENTANDO,9
+[0;32mI (118501) ROAST: Calefactor APAGADO[0m
+[0;32mI (118501) ROAST: Ventilador: ENFRIAMIENTO[0m
+[0;33mW (118501) ROAST: ENFRIAMIENTO: tueste terminado por el usuario[0m
+[0;32mI (120731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+120140,2026-12-07 17:55:30,CAFE,72.75,OK,CLARO,OK,12
+120440,2026-12-07 17:55:31,TAMBOR,72.50,OK,CLARO,OK,12
+[0;32mI (125731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+125140,2026-12-07 17:55:35,CAFE,72.75,OK,CLARO,OK,12
+[0;32mI (130731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+130140,2026-12-07 17:55:40,CAFE,72.75,OK,CLARO,OK,12
+130440,2026-12-07 17:55:41,TAMBOR,72.00,OK,CLARO,OK,12
+[0;32mI (135731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+135140,2026-12-07 17:55:45,CAFE,72.75,OK,CLARO,OK,12
+[0;32mI (140731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+140140,2026-12-07 17:55:50,CAFE,72.25,OK,CLARO,OK,12
+140440,2026-12-07 17:55:51,TAMBOR,72.50,OK,CLARO,OK,12
+[0;32mI (145731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+145140,2026-12-07 17:55:55,CAFE,72.75,OK,CLARO,OK,12
+[0;32mI (150731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+150140,2026-12-07 17:56:00,CAFE,72.75,OK,CLARO,OK,12
+150440,2026-12-07 17:56:01,TAMBOR,72.50,OK,CLARO,OK,12
+[0;32mI (155731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+155140,2026-12-07 17:56:05,CAFE,72.75,OK,CLARO,OK,12
+[0;32mI (160731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+160140,2026-12-07 17:56:10,CAFE,73.00,OK,CLARO,OK,12
+160440,2026-12-07 17:56:11,TAMBOR,72.00,OK,CLARO,OK,12
+[0;32mI (165731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+165140,2026-12-07 17:56:15,CAFE,72.75,OK,CLARO,OK,12
+[0;32mI (170731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+170140,2026-12-07 17:56:20,CAFE,72.75,OK,CLARO,OK,12
+170440,2026-12-07 17:56:21,TAMBOR,72.25,OK,CLARO,OK,12
+[0;32mI (175731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+175140,2026-12-07 17:56:25,CAFE,73.00,OK,CLARO,OK,12
+[0;33mW (179021) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (179021) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (180731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+180140,2026-12-07 17:56:30,CAFE,72.50,OK,CLARO,OK,12
+180440,2026-12-07 17:56:31,TAMBOR,72.00,OK,CLARO,OK,12
+[0;32mI (185731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+185140,2026-12-07 17:56:35,CAFE,72.75,OK,CLARO,OK,12
+[0;32mI (190731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+190140,2026-12-07 17:56:40,CAFE,72.50,OK,CLARO,OK,12
+190440,2026-12-07 17:56:41,TAMBOR,72.00,OK,CLARO,OK,12
+[0;32mI (192651) ROAST: Ventilador: APAGADO[0m
+[0;32mI (192651) ROAST: Fin del ciclo: cancelado por el usuario[0m
+[0;32mI (195731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+195140,2026-12-07 17:56:45,CAFE,73.00,OK,CLARO,OK,0
+[0;32mI (200731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+200140,2026-12-07 17:56:50,CAFE,72.75,OK,CLARO,OK,0
+200440,2026-12-07 17:56:51,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (201041) SD: tiempo de escritura SD: prom=14469 us max=19048 us (n=30)[0m
+[0;32mI (205731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+205140,2026-12-07 17:56:55,CAFE,73.00,OK,CLARO,OK,0
+[0;32mI (210731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+210140,2026-12-07 17:57:00,CAFE,72.75,OK,CLARO,OK,0
+210440,2026-12-07 17:57:01,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (215731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+215140,2026-12-07 17:57:05,CAFE,73.00,OK,CLARO,OK,0
+[0;32mI (220731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+220140,2026-12-07 17:57:10,CAFE,73.00,OK,CLARO,OK,0
+220440,2026-12-07 17:57:11,TAMBOR,72.75,OK,CLARO,OK,0
+[0;32mI (225731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+225140,2026-12-07 17:57:15,CAFE,73.00,OK,CLARO,OK,0
+[0;32mI (230731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+230140,2026-12-07 17:57:20,CAFE,73.00,OK,CLARO,OK,0
+230440,2026-12-07 17:57:21,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (235731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+235141,2026-12-07 17:57:25,CAFE,72.75,OK,CLARO,OK,0
+[0;32mI (240731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+240140,2026-12-07 17:57:30,CAFE,73.00,OK,CLARO,OK,0
+240440,2026-12-07 17:57:31,TAMBOR,72.75,OK,CLARO,OK,0
+[0;32mI (245731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+245140,2026-12-07 17:57:35,CAFE,72.50,OK,CLARO,OK,0
+[0;32mI (250731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+250140,2026-12-07 17:57:40,CAFE,73.00,OK,CLARO,OK,0
+250440,2026-12-07 17:57:41,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (255731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+255140,2026-12-07 17:57:45,CAFE,72.25,OK,CLARO,OK,0
+[0;32mI (260731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+260140,2026-12-07 17:57:50,CAFE,72.50,OK,CLARO,OK,0
+260440,2026-12-07 17:57:51,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (265731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+265140,2026-12-07 17:57:55,CAFE,73.00,OK,CLARO,OK,0
+[0;32mI (270731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+270140,2026-12-07 17:58:00,CAFE,72.75,OK,CLARO,OK,0
+270440,2026-12-07 17:58:01,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (275731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+275140,2026-12-07 17:58:05,CAFE,73.00,OK,CLARO,OK,0
+[0;32mI (280731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+280140,2026-12-07 17:58:10,CAFE,72.75,OK,CLARO,OK,0
+280440,2026-12-07 17:58:11,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (285731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+285140,2026-12-07 17:58:15,C

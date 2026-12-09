@@ -1,0 +1,1011 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\TostadorPart2.elf C:\Users\USUARIO\Downloads\TostadorPart2\TostadorPart2\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM3'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  6 2026 17:23:55[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2bd88h (179592) map[0m
+[0;32mI (150) esp_image: segment 1: paddr=0003bdb0 vaddr=3ffb0000 size=04268h ( 17000) load[0m
+[0;32mI (157) esp_image: segment 2: paddr=00040020 vaddr=400d0020 size=c389ch (800924) map[0m
+[0;32mI (442) esp_image: segment 3: paddr=001038c4 vaddr=3ffb4268 size=006a8h (  1704) load[0m
+[0;32mI (443) esp_image: segment 4: paddr=00103f74 vaddr=40080000 size=18934h (100660) load[0m
+[0;32mI (488) esp_image: segment 5: paddr=0011c8b0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[0;32mI (511) cpu_start: Multicore app[0m
+[0;32mI (519) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (519) cpu_start: Pro cpu start user code[0m
+[0;32mI (519) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (521) app_init: Application information:[0m
+[0;32mI (525) app_init: Project name:     TostadorPart2[0m
+[0;32mI (529) app_init: App version:      1[0m
+[0;32mI (533) app_init: Compile time:     Dec  8 2026 15:28:14[0m
+[0;32mI (538) app_init: ELF file SHA256:  f2e91a453...[0m
+[0;32mI (542) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (546) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (550) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (554) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (558) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (564) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (569) heap_init: At 3FFBF680 len 00020980 (130 KiB): DRAM[0m
+[0;32mI (574) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (580) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (585) heap_init: At 40098934 len 000076CC (29 KiB): IRAM[0m
+[0;32mI (592) spi_flash: detected chip: generic[0m
+[0;32mI (594) spi_flash: flash io: dio[0m
+[0;33mW (597) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (611) main_task: Started on CPU0[0m
+[0;32mI (611) main_task: Calling app_main()[0m
+[0;32mI (641) DS3231: RTC listo (OSF=0, hora confiable)[0m
+[0;32mI (651) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (691) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;32mI (731) SD: Archivo activo /sdcard/L0000001.TXT, ultimo seq en SD = 789[0m
+[0;32mI (731) MAIN: Cursor: archivo=1 off=117274 ultimo seq confirmado=654[0m
+[0;32mI (751) wifi:wifi driver task: 3ffd088c, prio:23, stack:6656, core=0[0m
+[0;32mI (761) wifi:wifi firmware version: e12a754[0m
+[0;32mI (761) wifi:wifi certification version: v7.0[0m
+[0;32mI (761) wifi:config NVS flash: enabled[0m
+[0;32mI (761) wifi:config nano formatting: disabled[0m
+[0;32mI (771) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (771) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (771) wifi:Init management short buffer num: 32[0m
+[0;32mI (781) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (781) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (791) wifi:Init static rx buffer num: 10[0m
+[0;32mI (791) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (801) wifi_init: rx ba win: 6[0m
+[0;32mI (801) wifi_init: accept mbox: 6[0m
+[0;32mI (801) wifi_init: tcpip mbox: 32[0m
+[0;32mI (801) wifi_init: udp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp mbox: 6[0m
+[0;32mI (811) wifi_init: tcp tx win: 5760[0m
+[0;32mI (811) wifi_init: tcp rx win: 5760[0m
+[0;32mI (821) wifi_init: tcp mss: 1440[0m
+[0;32mI (821) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (821) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (831) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (911) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (931) wifi:mode : sta (e0:8c:fe:e6:3e:80)[0m
+[0;32mI (931) wifi:enable tsf[0m
+[0;32mI (931) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (931) WEB: Conectando a 'Redmi 15'...[0m
+[1;31mE (951) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (951) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (951) mqtt_client: Error transport connect[0m
+[0;32mI (961) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (961) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (961) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (961) wifi:state: auth -> assoc (0x0)I (961) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+
+[0;32mI (971) mqtt_client: Client force reconnect requested[0m
+[0;32mI (961) main_task: Returned from app_main()[0m
+[1;31mE (981) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (991) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (991) mqtt_client: Error transport connect[0m
+[0;33mW (1001) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (1001) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (1971) wifi:state: assoc -> init (0x400)[0m
+[0;33mW (1991) WEB: Sin conexion con 'Redmi 15', reintentando...[0m
+[0;32mI (2481) MAIN: Reintentando MQTT (espera actual 2000 ms)[0m
+[0;32mI (2481) mqtt_client: Client force reconnect requested[0m
+[1;31mE (2481) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (2481) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (2491) mqtt_client: Error transport connect[0m
+[0;33mW (2491) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (2491) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (4291) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4311) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4321) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (4981) MAIN: Reintentando MQTT (espera actual 4000 ms)[0m
+[0;32mI (4981) mqtt_client: Client force reconnect requested[0m
+[1;31mE (4981) esp-tls: [sock=57] connect() error: Host is unreachable[0m
+[1;31mE (4981) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (4991) mqtt_client: Error transport connect[0m
+[0;33mW (4991) MAIN: MQTT_EVENT_ERROR[0m
+[0;33mW (4991) MAIN: MQTT_EVENT_DISCONNECTED: se reintenta con backoff[0m
+[0;32mI (5451) wifi:state: assoc -> assoc (0x0)[0m
+[0;32mI (5461) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (5501) wifi:connected with Redmi 15, aid = 5, channel 1, BW20, bssid = 26:1a:10:97:59:73[0m
+[0;32mI (5501) wifi:security: WPA2-PSK, phy: bgn, rssi: -58, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (5511) wifi:pm start, type: 0[0m
+
+[0;32mI (5511) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (5561) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (5561) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+5140,2026-12-08 20:30:22,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (6541) esp_netif_handlers: sta ip: 10.186.87.14, mask: 255.255.255.0, gw: 10.186.87.168[0m
+[0;32mI (6541) WEB: Conectado. Abre en el navegador: http://10.186.87.14[0m
+[0;32mI (6981) MAIN: Reintentando MQTT (espera actual 1000 ms)[0m
+[0;32mI (6981) mqtt_client: Client force reconnect requested[0m
+[0;32mI (7151) wifi:<ba-add>idx:0 (ifx:0, 26:1a:10:97:59:73), tid:0, ssn:4, winSize:64[0m
+[0;32mI (7171) MAIN: MQTT conectado[0m
+[0;32mI (7921) wifi:<ba-add>idx:1 (ifx:0, 26:1a:10:97:59:73), tid:6, ssn:2, winSize:64[0m
+[0;32mI (7921) WEB: SNTP sincronizado (epoch=1796761826): se ajustara el DS3231[0m
+[0;32mI (8731) DS3231: SNTP: RTC ajustado. antes=1796761826 ahora=1796761827 delta=+1 s[0m
+[0;32mI (10731) TERMOCUPLAS: periodo cafe = 5002 ms[0m
+10140,2026-12-08 20:30:27,CAFE,70.75,OK,CLARO,OK,0
+10440,2026-12-08 20:30:28,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (15731) TERMOCUPLAS: periodo cafe = 4998 ms[0m
+15140,2026-12-08 20:30:32,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (20731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+20140,2026-12-08 20:30:37,CAFE,71.00,OK,CLARO,OK,0
+20440,2026-12-08 20:30:38,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (25731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+25140,2026-12-08 20:30:42,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (30731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+30140,2026-12-08 20:30:47,CAFE,71.00,OK,CLARO,OK,0
+30440,2026-12-08 20:30:48,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (35731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+35140,2026-12-08 20:30:52,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (40731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+40140,2026-12-08 20:30:57,CAFE,71.00,OK,CLARO,OK,0
+40440,2026-12-08 20:30:58,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (45731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+45140,2026-12-08 20:31:02,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (50731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+50140,2026-12-08 20:31:07,CAFE,71.00,OK,CLARO,OK,0
+50440,2026-12-08 20:31:08,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (55731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+55140,2026-12-08 20:31:12,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (60731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+60140,2026-12-08 20:31:17,CAFE,71.00,OK,CLARO,OK,0
+60440,2026-12-08 20:31:18,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (65731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+65140,2026-12-08 20:31:22,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (70731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+70140,2026-12-08 20:31:27,CAFE,71.00,OK,CLARO,OK,0
+70440,2026-12-08 20:31:28,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (75731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+75140,2026-12-08 20:31:32,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (80731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+80140,2026-12-08 20:31:37,CAFE,70.75,OK,CLARO,OK,0
+80440,2026-12-08 20:31:38,TAMBOR,71.00,OK,CLARO,OK,0
+[0;32mI (85731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+85140,2026-12-08 20:31:42,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (90731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+90140,2026-12-08 20:31:47,CAFE,71.00,OK,CLARO,OK,0
+90440,2026-12-08 20:31:48,TAMBOR,70.50,OK,CLARO,OK,0
+[0;32mI (95731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+95140,2026-12-08 20:31:52,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (100731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+100140,2026-12-08 20:31:57,CAFE,71.00,OK,CLARO,OK,0
+100440,2026-12-08 20:31:58,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (101041) SD: tiempo de escritura SD: prom=14404 us max=16742 us (n=30)[0m
+[0;32mI (105731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+105140,2026-12-08 20:32:02,CAFE,70.25,OK,CLARO,OK,0
+[0;32mI (110731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+110140,2026-12-08 20:32:07,CAFE,71.00,OK,CLARO,OK,0
+110440,2026-12-08 20:32:08,TAMBOR,71.00,OK,CLARO,OK,0
+[0;32mI (115731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+115140,2026-12-08 20:32:12,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (120731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+120140,2026-12-08 20:32:17,CAFE,71.00,OK,CLARO,OK,0
+120440,2026-12-08 20:32:18,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (125731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+125140,2026-12-08 20:32:22,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (130731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+130140,2026-12-08 20:32:27,CAFE,71.00,OK,CLARO,OK,0
+130440,2026-12-08 20:32:28,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (135731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+135140,2026-12-08 20:32:32,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (140731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+140141,2026-12-08 20:32:37,CAFE,71.00,OK,CLARO,OK,0
+140440,2026-12-08 20:32:38,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (145731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+145140,2026-12-08 20:32:42,CAFE,70.25,OK,CLARO,OK,0
+[0;32mI (150731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+150140,2026-12-08 20:32:47,CAFE,71.00,OK,CLARO,OK,0
+150440,2026-12-08 20:32:48,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (155731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+155140,2026-12-08 20:32:52,CAFE,70.50,OK,CLARO,OK,0
+[0;32mI (160731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+160140,2026-12-08 20:32:57,CAFE,71.00,OK,CLARO,OK,0
+160440,2026-12-08 20:32:58,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (165731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+165140,2026-12-08 20:33:02,CAFE,70.75,OK,CLARO,OK,0
+����������������������������������������������������������������170731) TERMOCUPLAS: periodo cafe = 5000 ms
+170140,2026-12-08 20:33:07,CAFE,70.75,OK,CLARO,OK,0
+170440,2026-12-08 20:33:08,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (175731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+175140,2026-12-08 20:33:12,CAFE,70.75,OK,CLARO,OK,0
+����������������������������������������������������������������(180731) TERMOCUPLAS: periodo cafe = 5000 ms
+180140,2026-12-08 20:33:17,CAFE,70.75,OK,CLARO,OK,0
+180440,2026-12-08 20:33:18,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (185731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+185140,2026-12-08 20:33:22,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (190731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+190140,2026-12-08 20:33:27,CAFE,71.50,OK,CLARO,OK,0
+190440,2026-12-08 20:33:28,TAMBOR,71.25,OK,CLARO,OK,0
+[0;32mI (195731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+195140,2026-12-08 20:33:32,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (200731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+200140,2026-12-08 20:33:37,CAFE,70.75,OK,CLARO,OK,0
+200440,2026-12-08 20:33:38,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (201041) SD: tiempo de escritura SD: prom=14467 us max=17873 us (n=30)[0m
+[0;32mI (205731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+205140,2026-12-08 20:33:42,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (210731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+210140,2026-12-08 20:33:47,CAFE,70.75,OK,CLARO,OK,0
+210440,2026-12-08 20:33:48,TAMBOR,72.00,OK,CLARO,OK,0
+����������������������������������������������������������������(216031) sdmmc_cmd: sdmmc_write_sectors_dma: sdmmc_send_cmd returned 0x107, status 0x0
+[1;31mE (216041) diskio_sdmmc: sdmmc_write_blocks failed (0x107)[0m
+[1;31mE (216041) SD: Fallo de SD (extraida?): 1 muestras retenidas en RAM[0m
+[0;32mI (216041) TERMOCUPLAS: periodo cafe = 5318 ms[0m
+[0;33mW (216041) gpio: conflict found for GPIO[5][0m
+215140,2026-12-08 20:33:52,CAFE,70.00,OK,CLARO,OK,0
+[0;33mW (216051) gpio: conflict found for GPIO[5][0m
+[1;31mE (216101) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (216101) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (216101) gpio: conflict found for GPIO[5][0m
+[1;31mE (216101) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (220731) TERMOCUPLAS: periodo cafe = 4682 ms[0m
+220140,2026-12-08 20:33:57,CAFE,71.25,OK,CLARO,OK,0
+220440,2026-12-08 20:33:58,TAMBOR,71.75,OK,CLARO,OK,0
+[0;33mW (222031) gpio: conflict found for GPIO[5][0m
+[1;31mE (222071) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (222071) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (222071) gpio: conflict found for GPIO[5][0m
+[1;31mE (222071) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (225731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+225140,2026-12-08 20:34:02,CAFE,71.25,OK,CLARO,OK,0
+[0;33mW (227731) gpio: conflict found for GPIO[5][0m
+[1;31mE (227771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (227771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (227771) gpio: conflict found for GPIO[5][0m
+[1;31mE (227771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (230731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+230140,2026-12-08 20:34:07,CAFE,71.50,OK,CLARO,OK,0
+230440,2026-12-08 20:34:08,TAMBOR,72.00,OK,CLARO,OK,0
+[0;33mW (233031) gpio: conflict found for GPIO[5][0m
+[1;31mE (233071) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (233071) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (233071) gpio: conflict found for GPIO[5][0m
+[1;31mE (233071) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (235731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+235140,2026-12-08 20:34:12,CAFE,71.25,OK,CLARO,OK,0
+[0;33mW (238731) gpio: conflict found for GPIO[5][0m
+[1;31mE (238771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (238771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (238771) gpio: conflict found for GPIO[5][0m
+[1;31mE (238771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (240731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+240140,2026-12-08 20:34:17,CAFE,71.50,OK,CLARO,OK,0
+240440,2026-12-08 20:34:18,TAMBOR,72.00,OK,CLARO,OK,0
+[0;33mW (244031) gpio: conflict found for GPIO[5][0m
+[1;31mE (244071) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (244071) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (244071) gpio: conflict found for GPIO[5][0m
+[1;31mE (244071) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (245731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+245140,2026-12-08 20:34:22,CAFE,71.25,OK,CLARO,OK,0
+[0;33mW (249731) gpio: conflict found for GPIO[5][0m
+[1;31mE (249771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (249771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (249771) gpio: conflict found for GPIO[5][0m
+[1;31mE (249771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (250731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+250140,2026-12-08 20:34:27,CAFE,71.25,OK,CLARO,OK,0
+250440,2026-12-08 20:34:28,TAMBOR,72.25,OK,CLARO,OK,0
+[0;33mW (255031) gpio: conflict found for GPIO[5][0m
+[1;31mE (255071) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (255071) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (255071) gpio: conflict found for GPIO[5][0m
+[1;31mE (255071) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (255731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+255140,2026-12-08 20:34:32,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (260731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (260731) gpio: conflict found for GPIO[5][0m
+260140,2026-12-08 20:34:37,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (260771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (260771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (260771) gpio: conflict found for GPIO[5][0m
+[1;31mE (260771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+260440,2026-12-08 20:34:38,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (265731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (265731) gpio: conflict found for GPIO[5][0m
+265140,2026-12-08 20:34:42,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (265771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (265771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (265771) gpio: conflict found for GPIO[5][0m
+[1;31mE (265771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (270731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (270731) gpio: conflict found for GPIO[5][0m
+270140,2026-12-08 20:34:47,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (270771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (270771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (270771) gpio: conflict found for GPIO[5][0m
+[1;31mE (270771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+270440,2026-12-08 20:34:48,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (275731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (275731) gpio: conflict found for GPIO[5][0m
+275140,2026-12-08 20:34:52,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (275771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (275771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (275771) gpio: conflict found for GPIO[5][0m
+[1;31mE (275771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+����������������������������������������������������������������80731) TERMOCUPLAS: periodo cafe = 5000 ms
+[0;33mW (280731) gpio: conflict found for GPIO[5][0m
+280140,2026-12-08 20:34:57,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (280771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (280771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (280771) gpio: conflict found for GPIO[5][0m
+[1;31mE (280771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+280440,2026-12-08 20:34:58,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (285731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (285731) gpio: conflict found for GPIO[5][0m
+285140,2026-12-08 20:35:02,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (285771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (285771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (285771) gpio: conflict found for GPIO[5][0m
+[1;31mE (285771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (290731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (290731) gpio: conflict found for GPIO[5][0m
+290140,2026-12-08 20:35:07,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (290771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (290771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (290771) gpio: conflict found for GPIO[5][0m
+[1;31mE (290771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+290440,2026-12-08 20:35:08,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (295731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (295731) gpio: conflict found for GPIO[5][0m
+295140,2026-12-08 20:35:12,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (295771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (295771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (295771) gpio: conflict found for GPIO[5][0m
+[1;31mE (295771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (300731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (300731) gpio: conflict found for GPIO[5][0m
+300140,2026-12-08 20:35:17,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (300771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (300771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (300771) gpio: conflict found for GPIO[5][0m
+[1;31mE (300771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+300440,2026-12-08 20:35:18,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (305731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (305731) gpio: conflict found for GPIO[5][0m
+305140,2026-12-08 20:35:22,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (305771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (305771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (305771) gpio: conflict found for GPIO[5][0m
+[1;31mE (305771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (310731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (310731) gpio: conflict found for GPIO[5][0m
+310140,2026-12-08 20:35:27,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (310771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (310771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (310771) gpio: conflict found for GPIO[5][0m
+[1;31mE (310771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+310440,2026-12-08 20:35:28,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (315731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (315731) gpio: conflict found for GPIO[5][0m
+315140,2026-12-08 20:35:32,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (315771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (315771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (315771) gpio: conflict found for GPIO[5][0m
+[1;31mE (315771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (320731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (320731) gpio: conflict found for GPIO[5][0m
+320140,2026-12-08 20:35:37,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (320771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (320771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (320771) gpio: conflict found for GPIO[5][0m
+[1;31mE (320771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+320440,2026-12-08 20:35:38,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (325731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (325731) gpio: conflict found for GPIO[5][0m
+325140,2026-12-08 20:35:42,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (325771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (325771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (325771) gpio: conflict found for GPIO[5][0m
+[1;31mE (325771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (330731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (330731) gpio: conflict found for GPIO[5][0m
+330140,2026-12-08 20:35:47,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (330771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (330771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (330771) gpio: conflict found for GPIO[5][0m
+[1;31mE (330771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+330440,2026-12-08 20:35:48,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (335731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (335731) gpio: conflict found for GPIO[5][0m
+335140,2026-12-08 20:35:52,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (335771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (335771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (335771) gpio: conflict found for GPIO[5][0m
+[1;31mE (335771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (340731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (340731) gpio: conflict found for GPIO[5][0m
+340140,2026-12-08 20:35:57,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (340771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (340771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (340771) gpio: conflict found for GPIO[5][0m
+[1;31mE (340771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+340440,2026-12-08 20:35:58,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (345731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (345731) gpio: conflict found for GPIO[5][0m
+345140,2026-12-08 20:36:02,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (345771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (345771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (345771) gpio: conflict found for GPIO[5][0m
+[1;31mE (345771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (350731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (350731) gpio: conflict found for GPIO[5][0m
+350140,2026-12-08 20:36:07,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (350771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (350771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (350771) gpio: conflict found for GPIO[5][0m
+[1;31mE (350771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+350440,2026-12-08 20:36:08,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (355731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (355731) gpio: conflict found for GPIO[5][0m
+355140,2026-12-08 20:36:12,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (355771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (355771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (355771) gpio: conflict found for GPIO[5][0m
+[1;31mE (355771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (360731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (360731) gpio: conflict found for GPIO[5][0m
+360140,2026-12-08 20:36:17,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (360771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (360771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (360771) gpio: conflict found for GPIO[5][0m
+[1;31mE (360771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+360440,2026-12-08 20:36:18,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (365731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (365731) gpio: conflict found for GPIO[5][0m
+365140,2026-12-08 20:36:22,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (365771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (365771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (365771) gpio: conflict found for GPIO[5][0m
+[1;31mE (365771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (370731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (370731) gpio: conflict found for GPIO[5][0m
+370140,2026-12-08 20:36:27,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (370771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (370771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (370771) gpio: conflict found for GPIO[5][0m
+[1;31mE (370771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+370440,2026-12-08 20:36:28,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (375731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (375731) gpio: conflict found for GPIO[5][0m
+375140,2026-12-08 20:36:32,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (375771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (375771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (375771) gpio: conflict found for GPIO[5][0m
+[1;31mE (375771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (380731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (380731) gpio: conflict found for GPIO[5][0m
+380140,2026-12-08 20:36:37,CAFE,70.50,OK,CLARO,OK,0
+[1;31mE (380771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (380771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (380771) gpio: conflict found for GPIO[5][0m
+[1;31mE (380771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+380440,2026-12-08 20:36:38,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (385731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (385731) gpio: conflict found for GPIO[5][0m
+385140,2026-12-08 20:36:42,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (385771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (385771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (385771) gpio: conflict found for GPIO[5][0m
+[1;31mE (385771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (390731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (390731) gpio: conflict found for GPIO[5][0m
+390140,2026-12-08 20:36:47,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (390771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (390771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (390771) gpio: conflict found for GPIO[5][0m
+[1;31mE (390771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+390440,2026-12-08 20:36:48,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (395731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (395731) gpio: conflict found for GPIO[5][0m
+395140,2026-12-08 20:36:52,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (395771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (395771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (395771) gpio: conflict found for GPIO[5][0m
+[1;31mE (395771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (400731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (400731) gpio: conflict found for GPIO[5][0m
+400140,2026-12-08 20:36:57,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (400771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (400771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (400771) gpio: conflict found for GPIO[5][0m
+[1;31mE (400771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+400440,2026-12-08 20:36:58,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (405731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (405731) gpio: conflict found for GPIO[5][0m
+405140,2026-12-08 20:37:02,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (405771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (405771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (405771) gpio: conflict found for GPIO[5][0m
+[1;31mE (405771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (410731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (410731) gpio: conflict found for GPIO[5][0m
+410140,2026-12-08 20:37:07,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (410771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (410771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (410771) gpio: conflict found for GPIO[5][0m
+[1;31mE (410771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+410440,2026-12-08 20:37:08,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (415731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (415731) gpio: conflict found for GPIO[5][0m
+415140,2026-12-08 20:37:12,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (415771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (415771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (415771) gpio: conflict found for GPIO[5][0m
+[1;31mE (415771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (420731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (420731) gpio: conflict found for GPIO[5][0m
+420140,2026-12-08 20:37:17,CAFE,70.50,OK,CLARO,OK,0
+[1;31mE (420771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (420771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (420771) gpio: conflict found for GPIO[5][0m
+[1;31mE (420771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+420440,2026-12-08 20:37:18,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (425731) TERMOCUPLAS: periodo cafe = 5002 ms[0m
+[0;33mW (425731) gpio: conflict found for GPIO[5][0m
+425142,2026-12-08 20:37:22,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (425771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (425771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (425771) gpio: conflict found for GPIO[5][0m
+[1;31mE (425771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (430731) TERMOCUPLAS: periodo cafe = 4998 ms[0m
+[0;33mW (430731) gpio: conflict found for GPIO[5][0m
+430140,2026-12-08 20:37:27,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (430771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (430771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (430771) gpio: conflict found for GPIO[5][0m
+[1;31mE (430771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+430440,2026-12-08 20:37:28,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (435731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (435731) gpio: conflict found for GPIO[5][0m
+435140,2026-12-08 20:37:32,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (435771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (435771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (435771) gpio: conflict found for GPIO[5][0m
+[1;31mE (435771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (440731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (440731) gpio: conflict found for GPIO[5][0m
+440140,2026-12-08 20:37:37,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (440771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (440771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (440771) gpio: conflict found for GPIO[5][0m
+[1;31mE (440771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+440440,2026-12-08 20:37:38,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (445731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (445731) gpio: conflict found for GPIO[5][0m
+445140,2026-12-08 20:37:42,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (445771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (445771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (445771) gpio: conflict found for GPIO[5][0m
+[1;31mE (445771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+����������������������������������������������������������������(450731) TERMOCUPLAS: periodo cafe = 5000 ms
+[0;33mW (450731) gpio: conflict found for GPIO[5][0m
+450140,2026-12-08 20:37:47,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (450771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (450771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (450771) gpio: conflict found for GPIO[5][0m
+[1;31mE (450771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+450440,2026-12-08 20:37:48,TAMBOR,73.25,OK,CLARO,OK,0
+[0;32mI (455731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (455731) gpio: conflict found for GPIO[5][0m
+455140,2026-12-08 20:37:52,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (455771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (455771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (455771) gpio: conflict found for GPIO[5][0m
+[1;31mE (455771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (460731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (460731) gpio: conflict found for GPIO[5][0m
+460140,2026-12-08 20:37:57,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (460771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (460771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (460771) gpio: conflict found for GPIO[5][0m
+[1;31mE (460771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+460440,2026-12-08 20:37:58,TAMBOR,72.75,OK,CLARO,OK,0
+[0;32mI (465731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (465731) gpio: conflict found for GPIO[5][0m
+465140,2026-12-08 20:38:02,CAFE,72.00,OK,CLARO,OK,0
+[1;31mE (465771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (465771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (465771) gpio: conflict found for GPIO[5][0m
+[1;31mE (465771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (470731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (470731) gpio: conflict found for GPIO[5][0m
+470140,2026-12-08 20:38:07,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (470771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (470771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (470771) gpio: conflict found for GPIO[5][0m
+[1;31mE (470771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+470440,2026-12-08 20:38:08,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (475731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (475731) gpio: conflict found for GPIO[5][0m
+475140,2026-12-08 20:38:12,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (475771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (475771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (475771) gpio: conflict found for GPIO[5][0m
+[1;31mE (475771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (480731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (480731) gpio: conflict found for GPIO[5][0m
+480140,2026-12-08 20:38:17,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (480771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (480771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (480771) gpio: conflict found for GPIO[5][0m
+[1;31mE (480771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+480440,2026-12-08 20:38:18,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (485731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (485731) gpio: conflict found for GPIO[5][0m
+485140,2026-12-08 20:38:22,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (485771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (485771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (485771) gpio: conflict found for GPIO[5][0m
+[1;31mE (485771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (490731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (490731) gpio: conflict found for GPIO[5][0m
+490141,2026-12-08 20:38:27,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (490771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (490771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (490771) gpio: conflict found for GPIO[5][0m
+[1;31mE (490771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+490440,2026-12-08 20:38:28,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (495731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (495731) gpio: conflict found for GPIO[5][0m
+495140,2026-12-08 20:38:32,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (495771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (495771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (495771) gpio: conflict found for GPIO[5][0m
+[1;31mE (495771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (500731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (500731) gpio: conflict found for GPIO[5][0m
+500140,2026-12-08 20:38:37,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (500771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (500771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (500771) gpio: conflict found for GPIO[5][0m
+[1;31mE (500771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+500440,2026-12-08 20:38:38,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (505731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (505731) gpio: conflict found for GPIO[5][0m
+505140,2026-12-08 20:38:42,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (505771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (505771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (505771) gpio: conflict found for GPIO[5][0m
+[1;31mE (505771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+[0;32mI (510731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (510731) gpio: conflict found for GPIO[5][0m
+510140,2026-12-08 20:38:47,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (510771) sdmmc_sd: sdmmc_init_sd_if_cond: send_if_cond (1) returned 0x108[0m
+[1;31mE (510771) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[0;33mW (510771) gpio: conflict found for GPIO[5][0m
+[1;31mE (510771) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).[0m
+510440,2026-12-08 20:38:48,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (515731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (515731) gpio: conflict found for GPIO[5][0m
+515140,2026-12-08 20:38:52,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (515751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (515751) gpio: conflict found for GPIO[5][0m
+[1;31mE (515751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (520731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (520731) gpio: conflict found for GPIO[5][0m
+520140,2026-12-08 20:38:57,CAFE,72.25,OK,CLARO,OK,0
+[1;31mE (520751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (520751) gpio: conflict found for GPIO[5][0m
+[1;31mE (520751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+520440,2026-12-08 20:38:58,TAMBOR,72.75,OK,CLARO,OK,0
+[0;32mI (525731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (525731) gpio: conflict found for GPIO[5][0m
+525140,2026-12-08 20:39:02,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (525751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (525751) gpio: conflict found for GPIO[5][0m
+[1;31mE (525751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (530731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (530731) gpio: conflict found for GPIO[5][0m
+530140,2026-12-08 20:39:07,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (530751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (530751) gpio: conflict found for GPIO[5][0m
+[1;31mE (530751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+530440,2026-12-08 20:39:08,TAMBOR,73.00,OK,CLARO,OK,0
+[0;32mI (535731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (535731) gpio: conflict found for GPIO[5][0m
+535140,2026-12-08 20:39:12,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (535751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (535751) gpio: conflict found for GPIO[5][0m
+[1;31mE (535751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (540731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (540731) gpio: conflict found for GPIO[5][0m
+540140,2026-12-08 20:39:17,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (540751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (540751) gpio: conflict found for GPIO[5][0m
+[1;31mE (540751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+540440,2026-12-08 20:39:18,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (545731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (545731) gpio: conflict found for GPIO[5][0m
+545140,2026-12-08 20:39:22,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (545751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (545751) gpio: conflict found for GPIO[5][0m
+[1;31mE (545751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (550731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (550731) gpio: conflict found for GPIO[5][0m
+550140,2026-12-08 20:39:27,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (550751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (550751) gpio: conflict found for GPIO[5][0m
+[1;31mE (550751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+550440,2026-12-08 20:39:28,TAMBOR,72.75,OK,CLARO,OK,0
+[0;32mI (555731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (555731) gpio: conflict found for GPIO[5][0m
+555140,2026-12-08 20:39:32,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (555751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (555751) gpio: conflict found for GPIO[5][0m
+[1;31mE (555751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (560731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (560731) gpio: conflict found for GPIO[5][0m
+560140,2026-12-08 20:39:37,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (560751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (560751) gpio: conflict found for GPIO[5][0m
+[1;31mE (560751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+560440,2026-12-08 20:39:38,TAMBOR,72.75,OK,CLARO,OK,0
+[0;32mI (565731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (565731) gpio: conflict found for GPIO[5][0m
+565140,2026-12-08 20:39:42,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (565751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (565751) gpio: conflict found for GPIO[5][0m
+[1;31mE (565751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (570731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (570731) gpio: conflict found for GPIO[5][0m
+570140,2026-12-08 20:39:47,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (570751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (570751) gpio: conflict found for GPIO[5][0m
+[1;31mE (570751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+570440,2026-12-08 20:39:48,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (575731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (575731) gpio: conflict found for GPIO[5][0m
+575140,2026-12-08 20:39:52,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (575751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (575751) gpio: conflict found for GPIO[5][0m
+[1;31mE (575751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (580731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (580731) gpio: conflict found for GPIO[5][0m
+580140,2026-12-08 20:39:57,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (580751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (580751) gpio: conflict found for GPIO[5][0m
+[1;31mE (580751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+580440,2026-12-08 20:39:58,TAMBOR,72.75,OK,CLARO,OK,0
+[0;32mI (585731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (585731) gpio: conflict found for GPIO[5][0m
+585140,2026-12-08 20:40:02,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (585751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (585751) gpio: conflict found for GPIO[5][0m
+[1;31mE (585751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (590731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (590731) gpio: conflict found for GPIO[5][0m
+590140,2026-12-08 20:40:07,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (590751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (590751) gpio: conflict found for GPIO[5][0m
+[1;31mE (590751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+590440,2026-12-08 20:40:08,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (595731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (595731) gpio: conflict found for GPIO[5][0m
+595140,2026-12-08 20:40:12,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (595751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (595751) gpio: conflict found for GPIO[5][0m
+[1;31mE (595751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (600731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (600731) gpio: conflict found for GPIO[5][0m
+600140,2026-12-08 20:40:17,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (600751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (600751) gpio: conflict found for GPIO[5][0m
+[1;31mE (600751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+600440,2026-12-08 20:40:18,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (605731) TERMOCUPLAS: periodo cafe = 5001 ms[0m
+[0;33mW (605731) gpio: conflict found for GPIO[5][0m
+605140,2026-12-08 20:40:22,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (605751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (605751) gpio: conflict found for GPIO[5][0m
+[1;31mE (605751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (610731) TERMOCUPLAS: periodo cafe = 4999 ms[0m
+[0;33mW (610731) gpio: conflict found for GPIO[5][0m
+610140,2026-12-08 20:40:27,CAFE,71.75,OK,CLARO,OK,0
+[1;31mE (610751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (610751) gpio: conflict found for GPIO[5][0m
+[1;31mE (610751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+610440,2026-12-08 20:40:28,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (615731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (615731) gpio: conflict found for GPIO[5][0m
+615140,2026-12-08 20:40:32,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (615751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (615751) gpio: conflict found for GPIO[5][0m
+[1;31mE (615751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (620731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (620731) gpio: conflict found for GPIO[5][0m
+620140,2026-12-08 20:40:37,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (620751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (620751) gpio: conflict found for GPIO[5][0m
+[1;31mE (620751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+620440,2026-12-08 20:40:38,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (625731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (625731) gpio: conflict found for GPIO[5][0m
+625140,2026-12-08 20:40:42,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (625751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (625751) gpio: conflict found for GPIO[5][0m
+[1;31mE (625751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (630731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (630731) gpio: conflict found for GPIO[5][0m
+630140,2026-12-08 20:40:47,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (630751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (630751) gpio: conflict found for GPIO[5][0m
+[1;31mE (630751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+630440,2026-12-08 20:40:48,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (635731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (635731) gpio: conflict found for GPIO[5][0m
+635140,2026-12-08 20:40:52,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (635751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (635751) gpio: conflict found for GPIO[5][0m
+[1;31mE (635751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (640731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (640731) gpio: conflict found for GPIO[5][0m
+640140,2026-12-08 20:40:57,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (640751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (640751) gpio: conflict found for GPIO[5][0m
+[1;31mE (640751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+640440,2026-12-08 20:40:58,TAMBOR,72.25,OK,CLARO,OK,0
+[0;32mI (645731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (645731) gpio: conflict found for GPIO[5][0m
+645140,2026-12-08 20:41:02,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (645751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (645751) gpio: conflict found for GPIO[5][0m
+[1;31mE (645751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (650731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (650731) gpio: conflict found for GPIO[5][0m
+650140,2026-12-08 20:41:07,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (650751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (650751) gpio: conflict found for GPIO[5][0m
+[1;31mE (650751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+650440,2026-12-08 20:41:08,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (655731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (655731) gpio: conflict found for GPIO[5][0m
+655140,2026-12-08 20:41:12,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (655751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (655751) gpio: conflict found for GPIO[5][0m
+[1;31mE (655751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (660731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (660731) gpio: conflict found for GPIO[5][0m
+660140,2026-12-08 20:41:17,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (660751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (660751) gpio: conflict found for GPIO[5][0m
+[1;31mE (660751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+660440,2026-12-08 20:41:18,TAMBOR,72.75,OK,CLARO,OK,0
+[0;32mI (665731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (665731) gpio: conflict found for GPIO[5][0m
+665140,2026-12-08 20:41:22,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (665751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (665751) gpio: conflict found for GPIO[5][0m
+[1;31mE (665751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (670731) TERMOCUPLAS: periodo cafe = 5002 ms[0m
+[0;33mW (670731) gpio: conflict found for GPIO[5][0m
+670142,2026-12-08 20:41:27,CAFE,71.50,OK,CLARO,OK,0
+[1;31mE (670751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (670751) gpio: conflict found for GPIO[5][0m
+[1;31mE (670751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+670440,2026-12-08 20:41:28,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (675731) TERMOCUPLAS: periodo cafe = 4998 ms[0m
+[0;33mW (675731) gpio: conflict found for GPIO[5][0m
+675140,2026-12-08 20:41:32,CAFE,71.25,OK,CLARO,OK,0
+[1;31mE (675751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (675751) gpio: conflict found for GPIO[5][0m
+[1;31mE (675751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (680731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (680731) gpio: conflict found for GPIO[5][0m
+680140,2026-12-08 20:41:37,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (680751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (680751) gpio: conflict found for GPIO[5][0m
+[1;31mE (680751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+680440,2026-12-08 20:41:38,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (685731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (685731) gpio: conflict found for GPIO[5][0m
+685140,2026-12-08 20:41:42,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (685751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (685751) gpio: conflict found for GPIO[5][0m
+[1;31mE (685751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (690731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (690731) gpio: conflict found for GPIO[5][0m
+690140,2026-12-08 20:41:47,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (690751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (690751) gpio: conflict found for GPIO[5][0m
+[1;31mE (690751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+690440,2026-12-08 20:41:48,TAMBOR,71.50,OK,CLARO,OK,0
+[0;32mI (695731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (695731) gpio: conflict found for GPIO[5][0m
+695140,2026-12-08 20:41:52,CAFE,71.00,OK,CLARO,OK,0
+[1;31mE (695751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (695751) gpio: conflict found for GPIO[5][0m
+[1;31mE (695751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (700731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (700731) gpio: conflict found for GPIO[5][0m
+700140,2026-12-08 20:41:57,CAFE,70.50,OK,CLARO,OK,0
+[1;31mE (700751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (700751) gpio: conflict found for GPIO[5][0m
+[1;31mE (700751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+700440,2026-12-08 20:41:58,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (705731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (705731) gpio: conflict found for GPIO[5][0m
+705140,2026-12-08 20:42:02,CAFE,70.75,OK,CLARO,OK,0
+[1;31mE (705751) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).[0m
+[0;33mW (705751) gpio: conflict found for GPIO[5][0m
+[1;31mE (705751) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).[0m
+[0;32mI (710731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+[0;33mW (710731) gpio: conflict found for GPIO[5][0m
+710140,2026-12-08 20:42:07,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (710771) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;32mI (711001) SD: Archivo activo /sdcard/L0000001.TXT, ultimo seq en SD = 851[0m
+[0;32mI (711001) SD: SD (re)montada: se vacia el buffer en RAM[0m
+[0;32mI (711261) SD: tiempo de escritura SD: prom=8870 us max=15957 us (n=30)[0m
+[0;32mI (711531) SD: tiempo de escritura SD: prom=8344 us max=9933 us (n=30)[0m
+[0;32mI (711801) SD: tiempo de escritura SD: prom=8319 us max=10881 us (n=30)[0m
+710441,2026-12-08 20:42:08,TAMBOR,66.75,OK,CLARO,OK,0
+[0;32mI (712071) SD: tiempo de escritura SD: prom=8431 us max=10723 us (n=30)[0m
+[0;32mI (712371) SD: tiempo de escritura SD: prom=8846 us max=14629 us (n=30)[0m
+[0;32mI (715731) TERMOCUPLAS: periodo cafe = 5002 ms[0m
+715142,2026-12-08 20:42:12,CAFE,71.25,OK,CLARO,OK,0
+[0;32mI (720731) TERMOCUPLAS: periodo cafe = 4998 ms[0m
+720140,2026-12-08 20:42:17,CAFE,70.75,OK,CLARO,OK,0
+720440,2026-12-08 20:42:18,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (725731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+725140,2026-12-08 20:42:22,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (730731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+730140,2026-12-08 20:42:27,CAFE,71.00,OK,CLARO,OK,0
+730440,2026-12-08 20:42:28,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (735731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+735140,2026-12-08 20:42:32,CAFE,70.25,OK,CLARO,OK,0
+����������������������������������������������������������������40731) TERMOCUPLAS: periodo cafe = 5000 ms
+740140,2026-12-08 20:42:37,CAFE,70.75,OK,CLARO,OK,0
+740440,2026-12-08 20:42:38,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (745731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+745140,2026-12-08 20:42:42,CAFE,70.50,OK,CLARO,OK,0
+[0;32mI (750731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+750140,2026-12-08 20:42:47,CAFE,70.75,OK,CLARO,OK,0
+750440,2026-12-08 20:42:48,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (755731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+755140,2026-12-08 20:42:52,CAFE,70.50,OK,CLARO,OK,0
+[0;32mI (760731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+760140,2026-12-08 20:42:57,CAFE,70.75,OK,CLARO,OK,0
+760440,2026-12-08 20:42:58,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (765731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+765140,2026-12-08 20:43:02,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (770731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+770140,2026-12-08 20:43:07,CAFE,70.75,OK,CLARO,OK,0
+770440,2026-12-08 20:43:08,TAMBOR,72.00,OK,CLARO,OK,0
+���������������������������������������������������������������� (775731) TERMOCUPLAS: periodo cafe = 5000 ms
+775140,2026-12-08 20:43:12,CAFE,70.50,OK,CLARO,OK,0
+[0;32mI (780731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+780140,2026-12-08 20:43:17,CAFE,70.75,OK,CLARO,OK,0
+780440,2026-12-08 20:43:18,TAMBOR,72.00,OK,CLARO,OK,0
+[0;32mI (785731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+785140,2026-12-08 20:43:22,CAFE,70.75,OK,CLARO,OK,0
+[0;32mI (790731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+790140,2026-12-08 20:43:27,CAFE,70.75,OK,CLARO,OK,0
+790440,2026-12-08 20:43:28,TAMBOR,71.75,OK,CLARO,OK,0
+[0;32mI (795731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+795140,2026-12-08 20:43:32,CAFE,71.00,OK,CLARO,OK,0
+[0;32mI (800731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+800140,2026-12-08 20:43:37,CAFE,71.00,OK,CLARO,OK,0
+800440,2026-12-08 20:43:38,TAMBOR,72.50,OK,CLARO,OK,0
+[0;32mI (801041) SD: tiempo de escritura SD: prom=10760 us max=13514 us (n=30)[0m
+[0;32mI (805731) TERMOCUPLAS: periodo cafe = 5000 ms[0m
+805140,2026-12-08 20:43:42,CAFE,71.00,O

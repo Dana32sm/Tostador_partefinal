@@ -22,7 +22,6 @@ import time
 from datetime import datetime, timezone
 
 # ----------------------------------------------------------------------------
-# Configuracion (se puede sobreescribir con variables de entorno)
 # ----------------------------------------------------------------------------
 MQTT_HOST = os.environ.get("MQTT_HOST", "127.0.0.1")
 MQTT_PORT = int(os.environ.get("MQTT_PORT", "1883"))

@@ -6,7 +6,7 @@
   python3 web_nube.py verificar [--desde-id N --entry-base M]   # integridad y conteos (P3, I1)
   python3 web_nube.py saltar-historico                      # no publicar lo que ya hay en la base
 """
-import argparse
+import argparse #leer comandos de la temrinal
 import getpass
 import json
 import logging
@@ -15,14 +15,16 @@ import shutil
 import sqlite3
 import subprocess
 import sys
-import threading
+import threading 
 import time
-import urllib.error
+import urllib.error  #urlib peticiones de http
 import urllib.parse
 import urllib.request
 from contextlib import closing
 from datetime import datetime, timezone
 
+
+#lee credenciales y puertos desde las variables
 DB_PATH = os.environ.get("DB_PATH", "/var/lib/tostador/tostador.db")
 API_KEY = os.environ.get("THINGSPEAK_API_KEY", "").strip()      # fuera del codigo (nube.env)
 CANAL = os.environ.get("THINGSPEAK_CHANNEL", "3595820").strip()
@@ -32,9 +34,9 @@ PUERTO = int(os.environ.get("WEB_PORT", "5000"))
 BULK_URL = "https://api.thingspeak.com/channels/%s/bulk_update.json" % CANAL
 PERIODO_S = 16          # >= 15 s entre envios (plan gratuito)
 LOTE_MAX = 900          # filas por lote (limite gratuito: 960 mensajes por bulk_update)
-ESPERA_MAX_S = 300      # tope del backoff
+ESPERA_MAX_S = 300      # tope del backoff si se va el internet
 
-INSTALL_DIR = "/opt/tostador-gateway"
+INSTALL_DIR = "/opt/tostador-gateway" 
 ENV_FILE = "/etc/tostador/nube.env"
 UNIT_FILE = "/etc/systemd/system/tostador-web.service"
 
@@ -43,7 +45,7 @@ log = logging.getLogger("web_nube")
 UNIT = """\
 [Unit]
 Description=Servidor web local + ThingSpeak del tostador
-After=network-online.target tostador-gateway.service
+After=network-online.target tostador-gateway.service  #arranca despues de internet y gateway
 Wants=network-online.target
 
 [Service]
@@ -51,7 +53,7 @@ User=tostador
 Group=tostador
 EnvironmentFile=/etc/tostador/nube.env
 ExecStart=__PY__ /opt/tostador-gateway/web_nube.py servicio
-Restart=on-failure
+Restart=on-failure #reiniciando si falla 
 RestartSec=3
 
 [Install]
@@ -72,7 +74,7 @@ CREATE TABLE IF NOT EXISTS sync_nube (
 INSERT OR IGNORE INTO sync_nube (id) VALUES (1);
 """
 
-PAGINA = r"""<!DOCTYPE html>
+PAGINA = r"""<!DOCTYPE html>  #50 lecturas
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -117,12 +119,13 @@ PAGINA = r"""<!DOCTYPE html>
   <thead><tr><th>Fecha y hora</th><th>Sensor</th><th>Temp (°C)</th><th>Tueste</th><th>Alerta</th><th>t tueste</th><th>seq</th></tr></thead>
   <tbody id="tb"></tbody>
 </table>
-
+#tiempo y muestras
 <script>
 const PERIODO_MS = 5000, MAX_FILAS = 50, MAX_PUNTOS = 300;
 const $ = id => document.getElementById(id);
 let ultimoId = 0, filas = [], serie = { CAFE: [], TAMBOR: [] };
 
+#la primera convierte caracteres en codigo HTML para dibujarlas en la tabla
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = ms => new Date(ms).toLocaleString('es-CO', { hour12: false });
 const mmss = s => String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
@@ -147,7 +150,7 @@ function tabla() {
     '</td><td>' + mmss(f.t_tueste_s) + '</td><td>' + f.seq + '</td></tr>').join('');
 }
 
-function dibujar() {
+function dibujar() { #dibuja sobre el canvas 
   const cv = $('cv'), x = cv.getContext('2d'), W = cv.width, H = cv.height;
   x.clearRect(0, 0, W, H);
   const todos = serie.CAFE.concat(serie.TAMBOR);
@@ -204,7 +207,8 @@ function aplicar(d) {
 async function ciclo() {
   const ctrl = new AbortController();
   const to = setTimeout(() => ctrl.abort(), 4000);
-  try {
+  try {  
+  3polling cada 5 segundos y en la primero pide todas las muestras, despues solo pide las nuevas utilizando desde_id=ultimo id
     const url = ultimoId ? '/api/datos?desde_id=' + ultimoId + '&limite=200' : '/api/datos?limite=' + MAX_PUNTOS;
     const r = await fetch(url, { cache: 'no-store', signal: ctrl.signal });
     const d = await r.json().catch(() => ({ ok: false, error: 'respuesta inválida (HTTP ' + r.status + ')' }));
@@ -229,9 +233,12 @@ ciclo();
 # Base de datos
 # ----------------------------------------------------------------------------
 def db_escritura():
-    c = sqlite3.connect(DB_PATH, timeout=10)
-    c.execute("PRAGMA journal_mode=WAL")
+  #escribe los cambios nuevos al final de un archivo separado llamado tostador.db-wal, el journal_model wall
+  #jorunal lo que hace es registrar cambios de forma temporal antes de aplicarlos al archivo principal
+    c = sqlite3.connect(DB_PATH, timeout=10) # PRAGMA: consulta o configura comportamiento 
+    c.execute("PRAGMA journal_mode=WAL")  #Revisa bloques dañados del archivo tostador.db
     c.execute("PRAGMA synchronous=FULL")          # el estado de sync sobrevive a un corte de energia
+  #obliga al sistema a confirmar q los datos se grabaron fisicamente en la tarjeta antes de continuar, protegiendo el puntero de sincronización.
     return c
 
 
@@ -240,7 +247,7 @@ def db_lectura():
     if not os.path.exists(DB_PATH):
         raise sqlite3.OperationalError("no such table: la base aun no existe")
     c = sqlite3.connect(DB_PATH, timeout=2)
-    c.execute("PRAGMA query_only=ON")
+    c.execute("PRAGMA query_only=ON")  #abre consultas de la pag,web para q esta no modifique ni bloquee tablas..
     return c
 
 
@@ -263,17 +270,18 @@ def armar_lote(c, last_id):
     for _id, ts, sensor, temp, ok, tts in filas:
         if not ok:                                # termocupla desconectada: no se publica un 0 falso
             continue
-        e = entradas.setdefault(ts // 1000, {"created_at": fmt_created_at(ts // 1000)})
+        e = entradas.setdefault(ts // 1000, {"created_at": fmt_created_at(ts // 1000)}) #create_ad fusiona los datos separados de cafe y tambor, omite cuando Ok=0
         e["field1" if sensor == "CAFE" else "field2"] = round(temp, 2)
         e["field3"] = tts
     return filas, [entradas[k] for k in sorted(entradas)]
 
-
+#como viajan datos desde raspi hasta servidores de thinspeak
+#como es por el metodo post para enviar el datos, porque se entrega indo 
 def post_bulk(updates):
-    cuerpo = json.dumps({"write_api_key": API_KEY, "updates": updates}).encode("utf-8")
+    cuerpo = json.dumps({"write_api_key": API_KEY, "updates": updates}).encode("utf-8") #toma la clave y todas las lecturas y las envia en una cadena de texto JSON
     req = urllib.request.Request(BULK_URL, data=cuerpo, headers={"Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=15) as r:
+        with urllib.request.urlopen(req, timeout=15) as r: #da 15 segudnos de espera si thinspeak no funciona
             return r.status, r.read().decode("utf-8", "replace").strip()
     except urllib.error.HTTPError as e:           # 400, 401, 429...: hay codigo que interpretar
         return e.code, e.read().decode("utf-8", "replace").strip()
@@ -284,7 +292,7 @@ def registrar_error(db, http, msg):
         db.execute("UPDATE sync_nube SET ultimo_http=?, ultimo_msg=? WHERE id=1", (http, msg[:200]))
     log.warning("ThingSpeak: %s", msg)
 
-
+#http responde con 200 o 202
 def publicar_una_vez():
     """Devuelve (estado, espera_minima_s) con estado = 'vacio' | 'ok' | 'error'."""
     with closing(db_escritura()) as db:
@@ -336,7 +344,7 @@ def hilo_thingspeak():
         except Exception:
             log.exception("Error inesperado publicando")
             estado, minimo = "error", 0
-        if estado == "error":                     # backoff exponencial con tope
+        if estado == "error":                     # backoff exponencial con tope, hasta de 300segundos
             espera = min(max(espera * 2, minimo, PERIODO_S), ESPERA_MAX_S)
             log.info("Reintento en %d s", espera)
         else:
@@ -352,10 +360,10 @@ def crear_app():
     app = Flask(__name__)
 
     @app.route("/")
-    def pagina():
+    def pagina(): 
         return Response(PAGINA, mimetype="text/html")
 
-    @app.route("/api/datos")
+    @app.route("/api/datos") #recibe desde_id y limite en request.arg.get
     def api_datos():
         try:
             desde = int(request.args.get("desde_id", "0"))
@@ -382,16 +390,16 @@ def crear_app():
                                   "ultimo_http, ultimo_msg FROM sync_nube WHERE id=1").fetchone()
                 except sqlite3.OperationalError:          # el publicador aun no creo la tabla
                     s = None
-                pendientes = c.execute("SELECT COUNT(*) FROM lecturas WHERE id > ?",
+                pendientes = c.execute("SELECT COUNT(*) FROM lecturas WHERE id > ?", #mira cuando faltan por subir 
                                        (s[0] if s else 0,)).fetchone()[0]
         except sqlite3.OperationalError as exc:
             if "no such table" in str(exc):               # base vacia: no es un error
-                return jsonify(vacio)
+                return jsonify(vacio)    
             return jsonify(ok=False, error="base de datos no disponible: %s" % exc), 503
         except sqlite3.Error as exc:
             return jsonify(ok=False, error="error de base de datos: %s" % exc), 503
 
-        return jsonify(
+        return jsonify(  #retorna estructura 
             ok=True, ahora_ms=ahora, max_id=max_id, pendientes=pendientes,
             filas=[dict(id=r[0], seq=r[1], ts_ms=r[2], sensor=r[3], temp_c=r[4], ok=r[5],
                         tueste=r[6], alerta=r[7], t_tueste_s=r[8]) for r in rows],
@@ -406,18 +414,18 @@ def servicio():
     logging.basicConfig(level=logging.INFO, stream=sys.stdout,
                         format="%(asctime)s %(levelname)s %(message)s")
     logging.getLogger("werkzeug").setLevel(logging.WARNING)      # no llenar el journal cada 5 s
-    threading.Thread(target=hilo_thingspeak, daemon=True, name="thingspeak").start()
+    threading.Thread(target=hilo_thingspeak, daemon=True, name="thingspeak").start()  #primero hilo de ejecucion thread.threading y el daemin es el hilo subordinado 
     app = crear_app()
     log.info("Servidor web en http://0.0.0.0:%d", PUERTO)
-    app.run(host="0.0.0.0", port=PUERTO, debug=False, use_reloader=False, threaded=True)
-
+    app.run(host="0.0.0.0", port=PUERTO, debug=False, use_reloader=False, threaded=True)  #cuando da 0.0.0 enciende el servidor flask, threaded=true permite varios compus conectados al dasborad 
+#Esto es obligatorio en producción porque si use_reloader estuviera en True, Flask duplicaría el proceso en memoria y terminaría arrancando dos hilos de ThingSpeak al mismo tiempo, provocando envíos duplicados y errores
 
 # ----------------------------------------------------------------------------
 # Utilidades: verificar (P3, I1) y saltar-historico
 # ----------------------------------------------------------------------------
 def verificar(desde_id, entry_base):
     with closing(sqlite3.connect(DB_PATH, timeout=10)) as c:
-        ic = c.execute("PRAGMA integrity_check").fetchone()[0]
+        ic = c.execute("PRAGMA integrity_check").fetchone()[0] 
         total = c.execute("SELECT COUNT(*) FROM lecturas").fetchone()[0]
         try:
             last, enviadas, lotes = c.execute(
@@ -427,7 +435,7 @@ def verificar(desde_id, entry_base):
         pend = c.execute("SELECT COUNT(*) FROM lecturas WHERE id > ?", (last,)).fetchone()[0]
         esperadas = c.execute(
             "SELECT COUNT(*) FROM (SELECT ts_origen/1000 AS seg FROM lecturas "
-            "WHERE id > ? AND id <= ? AND ok=1 GROUP BY seg)", (desde_id, last)).fetchone()[0]
+            "WHERE id > ? AND id <= ? AND ok=1 GROUP BY seg)", (desde_id, last)).fetchone()[0] #cuenta cuantas entradas unicas por segundo desde_id, last_synced_id
 
     print("PRAGMA integrity_check ........ %s" % ic)
     print("Filas en SQLite ............... %d" % total)
@@ -442,7 +450,7 @@ def verificar(desde_id, entry_base):
     try:
         with urllib.request.urlopen(url, timeout=10) as r:
             ultimo = json.load(r).get("last_entry_id") or 0
-        print("last_entry_id en ThingSpeak ... %d" % ultimo)
+        print("last_entry_id en ThingSpeak ... %d" % ultimo) #consulta la API pública del canal de ThingSpeak para leer last_entry y compara valores
         en_nube = ultimo - entry_base
         print("Entradas nuevas en ThingSpeak . %d (last_entry_id - %d)" % (en_nube, entry_base))
         print("RESULTADO: %s" % ("COINCIDEN" if en_nube == esperadas and pend == 0
@@ -452,7 +460,7 @@ def verificar(desde_id, entry_base):
     print("\nPara una prueba nueva anota: --desde-id %d  --entry-base <last_entry_id actual>" % last)
 
 
-def saltar_historico():
+def saltar_historico():  #funcion si se quiere saltar los datos guardados
     with closing(db_escritura()) as db:
         db.executescript(SYNC_SQL)
         mx = db.execute("SELECT COALESCE(MAX(id), 0) FROM lecturas").fetchone()[0]
@@ -463,20 +471,25 @@ def saltar_historico():
 
 # ----------------------------------------------------------------------------
 # Instalacion como servicio de systemd
+#Gestor de servicio y arranque de linux
+#todo corre inmediatamente cuando After=network-online.target
+#Restart=on-failure significa que falla y espera a 3
 # ----------------------------------------------------------------------------
+
+
 def sh(*cmd):
     print("$", " ".join(cmd))
     subprocess.run(cmd, check=True)
 
 
 def instalar():
-    if os.geteuid() != 0:
+    if os.geteuid() != 0: #crear servicios del sistema en el system, se debe de colocar sudo
         sys.exit("Ejecuta con sudo: sudo /ruta/del/venv/bin/python3 web_nube.py instalar")
     try:
-        import flask  # noqa: F401
+        import flask  # noqa: F401 # importa libreria 
     except ImportError:
-        sys.exit("Este Python (%s) no tiene Flask. Usa el python3 del venv donde lo instalaste." % sys.executable)
-    if subprocess.run(["id", "tostador"], capture_output=True).returncode != 0:
+        sys.exit("Este Python (%s) no tiene Flask. Usa el python3 del venv donde lo instalaste." % sys.executable) #verficia que se ejcuta el instalador de flask
+    if subprocess.run(["id", "tostador"], capture_output=True).returncode != 0:#valida el usuario 
         sys.exit("No existe el usuario 'tostador': corre primero 'gateway.py instalar'.")
 
     os.makedirs(INSTALL_DIR, exist_ok=True)
@@ -486,7 +499,7 @@ def instalar():
         shutil.copy2(os.path.abspath(__file__), destino)
     os.chmod(destino, 0o755)
 
-    clave = getpass.getpass("Write API Key de ThingSpeak (Enter para omitir la nube): ").strip()
+    clave = getpass.getpass("Write API Key de ThingSpeak (Enter para omitir la nube): ").strip() #guarda la clave de thhingspeak
     with open(ENV_FILE, "w", encoding="utf-8") as f:
         f.write("DB_PATH=%s\nTHINGSPEAK_API_KEY=%s\nTHINGSPEAK_CHANNEL=%s\nWEB_PORT=%d\n"
                 % (DB_PATH, clave, CANAL, PUERTO))
